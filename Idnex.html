@@ -3,19 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ASHES FALL KING | TRTT VOYAGE Sovereign Command</title>
+  <title>ASHES FALL KING | Sovereign Cosmic Command</title>
   <style>
     :root {
-      --bg-void: #09090b;
-      --bg-obsidian: #111115;
-      --bg-card: #18181d;
-      --border-ash: #2a2a32;
-      --ember-core: #ff5500;
-      --ember-glow: #ff8800;
-      --gold-sovereign: #e2b857;
-      --text-ivory: #f4f4f6;
-      --text-smoke: #9ca3af;
-      --text-cinder: #6b7280;
+      --bg-deep: #050509;
+      --bg-panel: rgba(14, 15, 24, 0.82);
+      --border-glow: rgba(226, 184, 87, 0.28);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --gold: #e2b857;
+      --ember: #ff5500;
+      --cyan: #38bdf8;
+      --violet: #c084fc;
+      --emerald: #34d399;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
     }
 
     * {
@@ -25,380 +26,371 @@
     }
 
     body {
-      background-color: var(--bg-void);
-      color: var(--text-ivory);
+      background-color: var(--bg-deep);
+      color: var(--text-main);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.6;
-      overflow-x: hidden;
-      min-height: 100vh;
+      height: 100vh;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 270px 1fr;
     }
 
-    #ember-canvas {
+    /* Fullscreen Cosmic Canvas */
+    #universe-canvas {
       position: fixed;
-      top: 0;
-      left: 0;
+      inset: 0;
       width: 100vw;
       height: 100vh;
-      pointer-events: none;
       z-index: 0;
     }
 
-    .container {
+    /* Sidebar Navigation */
+    aside {
       position: relative;
-      z-index: 1;
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 2rem 1.5rem 4rem;
-    }
-
-    /* Header / Crown Bar */
-    header {
+      z-index: 2;
+      background: linear-gradient(180deg, rgba(10, 11, 18, 0.94), rgba(7, 8, 13, 0.96));
+      border-right: 1px solid var(--border-subtle);
+      backdrop-filter: blur(16px);
       display: flex;
-      flex-wrap: wrap;
+      flex-direction: column;
       justify-content: space-between;
-      align-items: center;
-      padding-bottom: 1.5rem;
-      border-bottom: 1px solid var(--border-ash);
-      gap: 1rem;
+      padding: 1.5rem 1.25rem;
     }
 
-    .brand {
+    .crest-box {
       display: flex;
       align-items: center;
       gap: 0.85rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border-subtle);
     }
 
-    .crown-sigil {
-      width: 42px;
-      height: 42px;
-      border: 1px solid var(--ember-core);
-      border-radius: 8px;
+    .crest-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: radial-gradient(circle at 30% 30%, rgba(255, 85, 0, 0.45), rgba(226, 184, 87, 0.1));
+      border: 1px solid var(--gold);
       display: grid;
       place-items: center;
-      background: radial-gradient(circle at center, rgba(255, 85, 0, 0.25), transparent);
-      box-shadow: 0 0 18px rgba(255, 85, 0, 0.2);
       font-weight: 900;
-      color: var(--gold-sovereign);
-      letter-spacing: 1px;
+      font-size: 0.9rem;
+      color: var(--gold);
+      box-shadow: 0 0 20px rgba(255, 85, 0, 0.25);
     }
 
-    .brand-text h1 {
-      font-size: 1.25rem;
-      letter-spacing: 0.14em;
+    .crest-title h1 {
+      font-size: 0.98rem;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
-      color: var(--text-ivory);
+      color: #fff;
     }
 
-    .brand-text span {
-      font-size: 0.75rem;
-      color: var(--gold-sovereign);
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-    }
-
-    .fleet-badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-    }
-
-    .badge {
+    .crest-title span {
       font-size: 0.72rem;
-      padding: 0.3rem 0.65rem;
-      border-radius: 999px;
-      border: 1px solid var(--border-ash);
-      background: var(--bg-obsidian);
-      color: var(--text-smoke);
-      letter-spacing: 0.05em;
+      color: var(--gold);
+      letter-spacing: 0.08em;
+      display: block;
     }
 
-    .badge.active {
-      border-color: var(--ember-core);
-      color: var(--ember-glow);
-      box-shadow: 0 0 10px rgba(255, 85, 0, 0.15);
-    }
-
-    /* Hero Section */
-    .hero {
-      padding: 3.5rem 0 2.5rem;
-      text-align: center;
-    }
-
-    .hero-tag {
-      display: inline-block;
-      font-size: 0.78rem;
-      text-transform: uppercase;
-      letter-spacing: 0.2em;
-      color: var(--ember-glow);
-      margin-bottom: 0.75rem;
-    }
-
-    .hero h2 {
-      font-size: clamp(2rem, 4.5vw, 3.25rem);
-      font-weight: 800;
-      letter-spacing: 0.04em;
-      line-height: 1.15;
-      margin-bottom: 1rem;
-      background: linear-gradient(135deg, #ffffff 20%, #e2b857 65%, #ff5500 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    .hero p {
-      max-width: 680px;
-      margin: 0 auto 2rem;
-      color: var(--text-smoke);
-      font-size: 1.05rem;
-    }
-
-    /* Navigation Tabs */
-    .tabs {
+    .nav-section {
+      margin-top: 1.25rem;
       display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      margin-bottom: 2.5rem;
+      flex-direction: column;
+      gap: 0.45rem;
     }
 
-    .tab-btn {
-      background: var(--bg-obsidian);
-      border: 1px solid var(--border-ash);
-      color: var(--text-smoke);
-      padding: 0.65rem 1.25rem;
-      border-radius: 6px;
-      cursor: pointer;
-      font-size: 0.88rem;
-      font-weight: 600;
-      letter-spacing: 0.06em;
+    .nav-label {
+      font-size: 0.68rem;
       text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--text-muted);
+      margin-bottom: 0.35rem;
+      padding-left: 0.5rem;
+    }
+
+    .nav-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-muted);
+      padding: 0.7rem 0.85rem;
+      border-radius: 10px;
+      text-align: left;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
       transition: all 0.2s ease;
     }
 
-    .tab-btn:hover {
-      border-color: var(--gold-sovereign);
-      color: var(--text-ivory);
+    .nav-btn:hover {
+      background: rgba(255, 255, 255, 0.04);
+      color: #fff;
     }
 
-    .tab-btn.active {
-      background: linear-gradient(180deg, rgba(255, 85, 0, 0.18), rgba(24, 24, 29, 0.95));
-      border-color: var(--ember-core);
-      color: var(--text-ivory);
-      box-shadow: 0 4px 20px rgba(255, 85, 0, 0.18);
+    .nav-btn.active {
+      background: linear-gradient(90deg, rgba(255, 85, 0, 0.22), rgba(226, 184, 87, 0.08));
+      border-color: var(--border-glow);
+      color: #fff;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
     }
 
-    .panel {
-      display: none;
-      animation: fadeIn 0.3s ease;
+    .dot-indicator {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      flex-shrink: 0;
     }
 
-    .panel.active {
+    .motto-card {
+      background: linear-gradient(145deg, rgba(255, 85, 0, 0.14), rgba(15, 16, 26, 0.9));
+      border: 1px solid var(--border-glow);
+      border-radius: 12px;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .motto-card p {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      line-height: 1.5;
+    }
+
+    .motto-card span {
       display: block;
+      margin-top: 0.4rem;
+      font-size: 0.7rem;
+      color: var(--text-muted);
     }
 
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(6px); }
-      to { opacity: 1; transform: translateY(0); }
+    /* Main Workspace Overlay */
+    main {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 1.5rem 2rem;
+      pointer-events: none;
     }
 
-    /* Grid & Cards */
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 1.25rem;
-    }
-
-    .card {
-      background: rgba(24, 24, 29, 0.85);
-      border: 1px solid var(--border-ash);
-      border-radius: 10px;
-      padding: 1.5rem;
-      backdrop-filter: blur(8px);
-      transition: border-color 0.2s ease, transform 0.2s ease;
-    }
-
-    .card:hover {
-      border-color: rgba(226, 184, 87, 0.5);
-      transform: translateY(-2px);
-    }
-
-    .card-header {
+    .top-hud {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 0.85rem;
-    }
-
-    .card-kicker {
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--ember-glow);
-      font-weight: 700;
-    }
-
-    .card h3 {
-      font-size: 1.15rem;
-      margin-bottom: 0.5rem;
-      color: var(--text-ivory);
-    }
-
-    .card p {
-      color: var(--text-smoke);
-      font-size: 0.92rem;
-    }
-
-    /* Interactive Decree Forger */
-    .forge-box {
-      background: var(--bg-obsidian);
-      border: 1px solid var(--border-ash);
-      border-radius: 10px;
-      padding: 1.75rem;
-    }
-
-    .forge-controls {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      flex-wrap: wrap;
       gap: 1rem;
-      margin-bottom: 1.25rem;
+      pointer-events: auto;
     }
 
-    label {
-      display: block;
+    .cycle-pill {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      backdrop-filter: blur(12px);
+      padding: 0.55rem 1rem;
+      border-radius: 999px;
       font-size: 0.78rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--gold-sovereign);
-      margin-bottom: 0.4rem;
-    }
-
-    input, select, textarea {
-      width: 100%;
-      background: var(--bg-void);
-      border: 1px solid var(--border-ash);
-      border-radius: 6px;
-      padding: 0.7rem 0.85rem;
-      color: var(--text-ivory);
-      font-family: inherit;
-      font-size: 0.92rem;
-    }
-
-    input:focus, select:focus, textarea:focus {
-      outline: none;
-      border-color: var(--ember-core);
-    }
-
-    .btn-primary {
-      background: linear-gradient(135deg, var(--ember-core), #cc3300);
-      color: #fff;
-      border: none;
-      padding: 0.75rem 1.5rem;
-      border-radius: 6px;
+      letter-spacing: 0.12em;
+      color: var(--gold);
       font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      cursor: pointer;
-      font-size: 0.85rem;
-      transition: opacity 0.2s ease;
     }
 
-    .btn-primary:hover {
-      opacity: 0.9;
+    .hud-links {
+      display: flex;
+      gap: 0.65rem;
     }
 
-    .btn-secondary {
-      background: transparent;
-      color: var(--gold-sovereign);
-      border: 1px solid var(--gold-sovereign);
-      padding: 0.7rem 1.25rem;
-      border-radius: 6px;
+    .hud-link {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-main);
+      text-decoration: none;
+      padding: 0.55rem 0.95rem;
+      border-radius: 8px;
+      font-size: 0.78rem;
       font-weight: 600;
+      backdrop-filter: blur(12px);
+      transition: border-color 0.2s ease;
+    }
+
+    .hud-link:hover {
+      border-color: var(--gold);
+    }
+
+    /* Floating Command Card (Bottom) */
+    .bottom-deck {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 1.25rem;
+      pointer-events: auto;
+      max-height: 280px;
+    }
+
+    .glass-panel {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      backdrop-filter: blur(16px);
+      border-radius: 14px;
+      padding: 1.25rem 1.4rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+    }
+
+    .panel-kicker {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-weight: 700;
+      margin-bottom: 0.35rem;
+    }
+
+    .glass-panel h2 {
+      font-size: 1.25rem;
+      margin-bottom: 0.45rem;
+      color: #fff;
+    }
+
+    .glass-panel p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .spark-form {
+      display: flex;
+      gap: 0.5rem;
+      margin-top: 0.85rem;
+    }
+
+    .spark-form input {
+      flex: 1;
+      background: rgba(5, 5, 9, 0.85);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 0.6rem 0.85rem;
+      color: #fff;
+      font-size: 0.85rem;
+    }
+
+    .spark-form input:focus {
+      outline: none;
+      border-color: var(--gold);
+    }
+
+    .spark-form button {
+      background: linear-gradient(135deg, var(--ember), #c23800);
+      border: none;
+      color: #fff;
+      padding: 0.6rem 1rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.78rem;
       letter-spacing: 0.06em;
       text-transform: uppercase;
       cursor: pointer;
-      font-size: 0.82rem;
-      margin-left: 0.5rem;
     }
 
-    .output-scroll {
-      margin-top: 1.5rem;
-      background: var(--bg-void);
-      border: 1px solid var(--border-ash);
-      border-left: 3px solid var(--gold-sovereign);
-      padding: 1.25rem;
-      border-radius: 6px;
-      font-family: "Courier New", Courier, monospace;
-      font-size: 0.88rem;
-      white-space: pre-wrap;
-      color: var(--text-ivory);
-    }
-
-    /* Footer */
-    footer {
-      margin-top: 4rem;
-      padding-top: 1.5rem;
-      border-top: 1px solid var(--border-ash);
+    .star-tags {
       display: flex;
       flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 1rem;
-      font-size: 0.82rem;
-      color: var(--text-cinder);
+      gap: 0.45rem;
+      margin-top: 0.75rem;
+      max-height: 95px;
+      overflow-y: auto;
     }
 
-    footer strong {
-      color: var(--text-smoke);
+    .star-tag {
+      font-size: 0.74rem;
+      padding: 0.28rem 0.65rem;
+      border-radius: 999px;
+      background: rgba(226, 184, 87, 0.12);
+      border: 1px solid rgba(226, 184, 87, 0.35);
+      color: var(--gold);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    @media (max-width: 900px) {
+      body {
+        grid-template-columns: 1fr;
+        overflow-y: auto;
+        height: auto;
+      }
+      aside {
+        border-right: none;
+        border-bottom: 1px solid var(--border-subtle);
+      }
+      .bottom-deck {
+        grid-template-columns: 1fr;
+        max-height: none;
+        margin-top: 14rem;
+      }
     }
   </style>
 </head>
 <body>
-  <canvas id="ember-canvas"></canvas>
+  <canvas id="universe-canvas"></canvas>
 
-  <div class="container">
-    <header>
-      <div class="brand">
-        <div class="crown-sigil">AFK</div>
-        <div class="brand-text">
+  <aside>
+    <div>
+      <div class="crest-box">
+        <div class="crest-icon">AFK</div>
+        <div class="crest-title">
           <h1>Ashes Fall King</h1>
-          <span>TRTT VOYAGE Sovereign Division</span>
+          <span>TRTT VOYAGE • GEMINI NODE</span>
         </div>
       </div>
-      <div class="fleet-badges">
-        <span class="badge">DIAMOND KING</span>
-        <span class="badge">MUSE</span>
-        <span class="badge active">ASHES FALL KING • ONLINE</span>
+
+      <div class="nav-section">
+        <div class="nav-label">Cosmic Universes</div>
+        <button class="nav-btn active" data-node="core">
+          <span class="dot-indicator" style="background:#ff5500; box-shadow:0 0 8px #ff5500;"></span>
+          Command Center Core
+        </button>
+        <button class="nav-btn" data-node="learning">
+          <span class="dot-indicator" style="background:#c084fc; box-shadow:0 0 8px #c084fc;"></span>
+          Learning Universe
+        </button>
+        <button class="nav-btn" data-node="ideas">
+          <span class="dot-indicator" style="background:#e2b857; box-shadow:0 0 8px #e2b857;"></span>
+          Idea Constellation
+        </button>
+        <button class="nav-btn" data-node="build">
+          <span class="dot-indicator" style="background:#38bdf8; box-shadow:0 0 8px #38bdf8;"></span>
+          Zero-Dependency Forge
+        </button>
+        <button class="nav-btn" data-node="fleet">
+          <span class="dot-indicator" style="background:#34d399; box-shadow:0 0 8px #34d399;"></span>
+          TRTT Voyage Fleet
+        </button>
       </div>
-    </header>
+    </div>
 
-    <section class="hero">
-      <div class="hero-tag">100% Original Architecture • Zero External Dependencies</div>
-      <h2>From Cinders, We Forge Sovereignty.</h2>
-      <p>
-        An autonomous command center, world-building engine, and version-controlled memory vault built exclusively for the TRTT VOYAGE fleet.
-      </p>
-    </section>
+    <div class="motto-card">
+      <p>One Team. One Vision.<br/>One Journey.</p>
+      <span>Forged by Gemini for Taher Md. Abu</span>
+    </div>
+  </aside>
 
-    <nav class="tabs" role="tablist">
-      <button class="tab-btn active" data-tab="throne">The Throne Room</button>
-      <button class="tab-btn" data-tab="forger">Decree & Commit Forger</button>
-      <button class="tab-btn" data-tab="codex">Sovereign Codex</button>
-    </nav>
+  <main>
+    <div class="top-hud">
+      <div class="cycle-pill">LEARN &bull; IMAGINE &bull; BUILD &bull; SHARE</div>
+      <div class="hud-links">
+        <a href="beacon.html" class="hud-link">Sovereign Seal Beacon</a>
+        <a href="https://github.com" target="_blank" rel="noopener" class="hud-link">TRTT-VOYAGE GitHub</a>
+      </div>
+    </div>
 
-    <!-- PANEL 1: THRONE ROOM -->
-    <section id="throne" class="panel active">
-      <div class="grid">
-        <article class="card">
-          <div class="card-header">
-            <span class="card-kicker">Pillar I • Origin</span>
-          </div>
-          <h3>Zero Borrowed Code</h3>
-          <p>
-            Every line of structure, physics, and logic in this repository is forged from scratch. No copied templates, no bloated frameworks—pure sovereign craftsmanship.
-          </p>
-        </article>
-
-        <article class="card">
-          <div class="card-header">
-            <span class="card-kicker">Pillar II • Fleet Sync</span>
-          </div>
-          <h3>TRTT VOYAGE Ecosystem</h3>
-          <p>
+    <div class="bottom-deck">
+      <section class="glass-panel" id="telemetry-panel">
+        <div>
+          <div class="panel-kicker" id="panel-kicker" style="color:#ff5500;">CENTRAL SOVEREIGN CORE</div>
+          <h2 id="panel-title">Ashes Fall Command Center</h2>
