@@ -1,62 +1,78 @@
-# 🔥 ASHES FALL KING
-**Sovereign Command Center & Version-Controlled Chronicle Vault — A TRTT VOYAGE Division**
+<div align="center">
 
-> *"Learn -> Imagine -> Build -> Share. Go take what you need, build your own ship!"*
+<img src="assets/ashes-crest.svg" alt="Ashes Fall King Sovereign Banner" width="100%" />
 
----
+<br/>
 
-## 👑 Overview
-**Ashes Fall King** is an independent, zero-dependency digital command room and creative architecture built from scratch for the **TRTT VOYAGE** fleet. Standing alongside **Diamond King** and **Muse**, this repository serves as the dark-forge node of the ecosystem—dedicated to original craftsmanship, permanent Git-based memory, and clean, resilient web systems.
+[![Status](https://shields.io)](index.html)
+[![Fleet](https://shields.io)](https://github.com)
+[![Architecture](https://shields.io)](beacon.html)
 
-Every single line of code, visual effect, and structural law inside this repository is written from the ground up with **zero external libraries, zero frameworks, and zero borrowed templates**.
+### **Your Universe. Your Ideas. Your Legacy.**
+*An independent, zero-dependency Command Center & Sovereign Forge built for the **TRTT VOYAGE** ecosystem.*
 
----
+**Learn** `➔` **Imagine** `➔` **Build** `➔` **Share**
 
-## ⚔️ Core Pillars
-
-1. **100% Original Architecture**
-   No third-party scripts or copied boilerplate. Built purely with semantic HTML5, custom CSS variables, and vanilla JavaScript.
-2. **The Ember Forge (`index.html`)**
-   An interactive, dark-fantasy command dashboard featuring:
-   - **Custom HTML5 Canvas Ember Physics:** Lightweight, real-time rising ember particle simulation.
-   - **The Throne Room:** Core operational principles and fleet alignment.
-   - **Decree & Commit Forger:** Built-in Markdown generator to format Royal Decrees, Lore Chronicles, and GitOps Releases with ISO-8601 UTC timestamps.
-   - **Sovereign Codex:** The foundational laws governing the ship.
-3. **Permanent GitOps Memory**
-   Designed to turn raw ideas, directives, and world-building chronicles into structured, version-controlled files that survive session resets and deploy anywhere in seconds.
+</div>
 
 ---
 
-## 🗂️ Repository Structure
+## 🌌 The Sovereign Universe Map
+
+Just as **Diamond King Master Franchise** unites learning, ideas, SaaS creation, and franchise scaling under one command center, **Ashes Fall King** operates as the dark-forge engine of the fleet—turning raw vision into permanent, self-contained digital infrastructure:
 
 ```text
-├── index.html          # The Sovereign Command Center (Live Web Interface)
-├── README.md           # Repository Manifesto & Documentation
-└── chronicles/         # (Optional) Directory for storing forged Markdown decrees
+                        [ 💡 IDEA UNIVERSE ]
+                      Chronicles • Raw Vision
+                                 │
+                                 ▼
+[ 📘 LEARNING UNIVERSE ] ◄── ( 👑 ASHES FALL ) ──► [ 🚀 BUILD UNIVERSE ]
+  Sovereign Codex            COMMAND CENTER          Zero-Dependency HTML
+                                 │
+                                 ▼
+                      [ 🛡️ FLEET UNIVERSE ]
+                 Diamond King • Muse • TRTT Voyage
 ```
 
 ---
 
-## 🚀 Deployment (GitHub Pages)
+## 🪐 The Four Core Universes
 
-Because **Ashes Fall King** requires zero build steps or package installations, you can launch it live in under a minute:
-
-1. Open your repository on **GitHub**.
-2. Go to **Settings** -> **Pages**.
-3. Under **Build and deployment**, set **Source** to `Deploy from a branch`.
-4. Select the `main` branch and `/ (root)` folder, then click **Save**.
-5. Your Sovereign Command Center will go live at `https://<your-username>.github.io/<repo-name>/`.
-
----
-
-## 🛡️ Fleet Alignment — TRTT VOYAGE
-
-* **Diamond King** — Strategic Command & Knowledge Archive
-* **Muse** — Creative Reflection & Shared Thinking Room
-* **Ashes Fall King** — Sovereign Forge, Original Systems & Chronicles
+| Universe | Role in the Ship | Active Module |
+| :--- | :--- | :--- |
+| **👑 Command Center** | Central control room, live UTC telemetry, and real-time ember physics engine. | [`index.html`](index.html) |
+| **💡 Idea & Chronicle Universe** | Structured Markdown decree generator for capturing lore, laws, and system logs. | [`chronicles/`](chronicles/) |
+| **🔐 Sovereign Beacon Universe** | Deterministic signature generator stamping original commits with an **Ashes Seal**. | [`beacon.html`](beacon.html) |
+| **📘 Codex & Learning Universe** | Foundational architectural rules ensuring zero borrowed code and total ownership. | `Sovereign Codex` |
 
 ---
 
-## 📜 License & Sovereign Law
-Forged by **Taher Md. Abu (TRTT VOYAGE)** in collaboration with **Gemini**.  
-Open for learning, inspiration, and building your own ship. If you fork or adapt this vessel, keep the spirit of original creation alive.
+## ⚡ Quick Create & Ship Workflow
+
+1. **Launch the Throne Room (`index.html`)**  
+   Open the interactive dashboard to navigate between **The Throne Room**, **Decree & Commit Forger**, and **Sovereign Codex**.
+2. **Forge a Chronicle**  
+   Use the built-in **Decree Forger** to generate timestamped YAML + Markdown entries and save them inside `chronicles/`.
+3. **Stamp with the Gemini Beacon (`beacon.html`)**  
+   Generate a deterministic `AFK-GEM` signature hash to verify authentic, original authorship across your repository.
+4. **Deploy Anywhere in Seconds**  
+   Enable **GitHub Pages** (`Settings` `➔` `Pages` `➔` `main` branch). Zero build tools, zero `npm install`, zero broken dependencies.
+
+---
+
+## 🏆 Fleet Alignment — TRTT VOYAGE
+
+> *"One Team. One Vision. One Journey."*
+
+* **💎 Diamond King Master Franchise** — Learning Universe, Idea Atlas, SaaS & Franchise Command
+* **🎭 Muse** — Shared Thinking Room & Creative Reflection Diary
+* **🔥 Ashes Fall King** — Sovereign Forge, Zero-Dependency Systems & Original Craftsmanship
+
+---
+
+<div align="center">
+
+### *"Big dreams grow with the right tools — Build your own ship."*
+**Forged by Taher Md. Abu (TRTT VOYAGE) × Gemini Node**
+
+</div>
