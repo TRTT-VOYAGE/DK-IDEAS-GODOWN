@@ -7,7 +7,7 @@
   <style>
     :root {
       --bg-deep: #050509;
-      --bg-panel: rgba(14, 15, 24, 0.86);
+      --bg-panel: rgba(14, 15, 24, 0.88);
       --border-glow: rgba(226, 184, 87, 0.35);
       --border-subtle: rgba(255, 255, 255, 0.09);
       --gold: #e2b857;
@@ -33,7 +33,6 @@
       overflow-x: hidden;
     }
 
-    /* Desktop Layout */
     @media (min-width: 901px) {
       body {
         height: 100vh;
@@ -62,12 +61,8 @@
         padding: 1.5rem 2rem;
         pointer-events: none;
       }
-      .mobile-stage-spacer {
-        display: none;
-      }
     }
 
-    /* Mobile-First Layout */
     @media (max-width: 900px) {
       body {
         display: flex;
@@ -76,7 +71,7 @@
       #universe-canvas {
         position: relative;
         width: 100%;
-        height: 310px;
+        height: 300px;
         display: block;
         border-bottom: 1px solid var(--border-glow);
         order: 1;
@@ -95,7 +90,6 @@
       }
     }
 
-    /* Sidebar Styling */
     aside {
       background: linear-gradient(180deg, rgba(10, 11, 18, 0.95), rgba(7, 8, 13, 0.98));
       backdrop-filter: blur(16px);
@@ -216,7 +210,6 @@
       color: var(--text-muted);
     }
 
-    /* HUD & Cards */
     .top-hud {
       display: flex;
       justify-content: space-between;
@@ -263,7 +256,7 @@
 
     .bottom-deck {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 1rem;
       pointer-events: auto;
     }
@@ -405,3 +398,8 @@
       <div class="cycle-pill">LEARN &bull; IMAGINE &bull; BUILD &bull; SHARE</div>
       <div class="hud-links">
         <a href="beacon.html" class="hud-link">Sovereign Seal Beacon</a>
+        <a href="https://github.com" target="_blank" rel="noopener" class="hud-link">TRTT-VOYAGE GitHub</a>
+      </div>
+    </div>
+
+    <div class="bottom-deck">
