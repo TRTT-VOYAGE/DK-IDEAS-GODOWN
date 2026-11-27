@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASHES FALL KING | TRTT VOYAGE Sovereign Command</title>
+  <style>
+    :root {
+      --bg-void: #09090b;
+      --bg-obsidian: #111115;
+      --bg-card: #18181d;
+      --border-ash: #2a2a32;
+      --ember-core: #ff5500;
+      --ember-glow: #ff8800;
+      --gold-sovereign: #e2b857;
+      --text-ivory: #f4f4f6;
+      --text-smoke: #9ca3af;
+      --text-cinder: #6b7280;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-void);
+      color: var(--text-ivory);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    #ember-canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+    }
+
+    /* Header / Crown Bar */
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border-ash);
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .crown-sigil {
+      width: 42px;
+      height: 42px;
+      border: 1px solid var(--ember-core);
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+      background: radial-gradient(circle at center, rgba(255, 85, 0, 0.25), transparent);
+      box-shadow: 0 0 18px rgba(255, 85, 0, 0.2);
+      font-weight: 900;
+      color: var(--gold-sovereign);
+      letter-spacing: 1px;
+    }
+
+    .brand-text h1 {
+      font-size: 1.25rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-ivory);
+    }
+
+    .brand-text span {
+      font-size: 0.75rem;
+      color: var(--gold-sovereign);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .fleet-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .badge {
+      font-size: 0.72rem;
+      padding: 0.3rem 0.65rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-ash);
+      background: var(--bg-obsidian);
+      color: var(--text-smoke);
+      letter-spacing: 0.05em;
+    }
+
+    .badge.active {
+      border-color: var(--ember-core);
+      color: var(--ember-glow);
+      box-shadow: 0 0 10px rgba(255, 85, 0, 0.15);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 3.5rem 0 2.5rem;
+      text-align: center;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--ember-glow);
+      margin-bottom: 0.75rem;
+    }
+
+    .hero h2 {
+      font-size: clamp(2rem, 4.5vw, 3.25rem);
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      line-height: 1.15;
+      margin-bottom: 1rem;
+      background: linear-gradient(135deg, #ffffff 20%, #e2b857 65%, #ff5500 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      max-width: 680px;
+      margin: 0 auto 2rem;
+      color: var(--text-smoke);
+      font-size: 1.05rem;
+    }
+
+    /* Navigation Tabs */
+    .tabs {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .tab-btn {
+      background: var(--bg-obsidian);
+      border: 1px solid var(--border-ash);
+      color: var(--text-smoke);
+      padding: 0.65rem 1.25rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.88rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--gold-sovereign);
+      color: var(--text-ivory);
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(180deg, rgba(255, 85, 0, 0.18), rgba(24, 24, 29, 0.95));
+      border-color: var(--ember-core);
+      color: var(--text-ivory);
+      box-shadow: 0 4px 20px rgba(255, 85, 0, 0.18);
+    }
+
+    .panel {
+      display: none;
+      animation: fadeIn 0.3s ease;
+    }
+
+    .panel.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Grid & Cards */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: rgba(24, 24, 29, 0.85);
+      border: 1px solid var(--border-ash);
+      border-radius: 10px;
+      padding: 1.5rem;
+      backdrop-filter: blur(8px);
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .card:hover {
+      border-color: rgba(226, 184, 87, 0.5);
+      transform: translateY(-2px);
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.85rem;
+    }
+
+    .card-kicker {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--ember-glow);
+      font-weight: 700;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 0.5rem;
+      color: var(--text-ivory);
+    }
+
+    .card p {
+      color: var(--text-smoke);
+      font-size: 0.92rem;
+    }
+
+    /* Interactive Decree Forger */
+    .forge-box {
+      background: var(--bg-obsidian);
+      border: 1px solid var(--border-ash);
+      border-radius: 10px;
+      padding: 1.75rem;
+    }
+
+    .forge-controls {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    label {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold-sovereign);
+      margin-bottom: 0.4rem;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      background: var(--bg-void);
+      border: 1px solid var(--border-ash);
+      border-radius: 6px;
+      padding: 0.7rem 0.85rem;
+      color: var(--text-ivory);
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--ember-core);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--ember-core), #cc3300);
+      color: #fff;
+      border: none;
+      padding: 0.75rem 1.5rem;
+      border-radius: 6px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      cursor: pointer;
+      font-size: 0.85rem;
+      transition: opacity 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.9;
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--gold-sovereign);
+      border: 1px solid var(--gold-sovereign);
+      padding: 0.7rem 1.25rem;
+      border-radius: 6px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      cursor: pointer;
+      font-size: 0.82rem;
+      margin-left: 0.5rem;
+    }
+
+    .output-scroll {
+      margin-top: 1.5rem;
+      background: var(--bg-void);
+      border: 1px solid var(--border-ash);
+      border-left: 3px solid var(--gold-sovereign);
+      padding: 1.25rem;
+      border-radius: 6px;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 0.88rem;
+      white-space: pre-wrap;
+      color: var(--text-ivory);
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 4rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-ash);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.82rem;
+      color: var(--text-cinder);
+    }
+
+    footer strong {
+      color: var(--text-smoke);
+    }
+  </style>
+</head>
+<body>
+  <canvas id="ember-canvas"></canvas>
+
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="crown-sigil">AFK</div>
+        <div class="brand-text">
+          <h1>Ashes Fall King</h1>
+          <span>TRTT VOYAGE Sovereign Division</span>
+        </div>
+      </div>
+      <div class="fleet-badges">
+        <span class="badge">DIAMOND KING</span>
+        <span class="badge">MUSE</span>
+        <span class="badge active">ASHES FALL KING • ONLINE</span>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-tag">100% Original Architecture • Zero External Dependencies</div>
+      <h2>From Cinders, We Forge Sovereignty.</h2>
+      <p>
+        An autonomous command center, world-building engine, and version-controlled memory vault built exclusively for the TRTT VOYAGE fleet.
+      </p>
+    </section>
+
+    <nav class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="throne">The Throne Room</button>
+      <button class="tab-btn" data-tab="forger">Decree & Commit Forger</button>
+      <button class="tab-btn" data-tab="codex">Sovereign Codex</button>
+    </nav>
+
+    <!-- PANEL 1: THRONE ROOM -->
+    <section id="throne" class="panel active">
+      <div class="grid">
+        <article class="card">
+          <div class="card-header">
+            <span class="card-kicker">Pillar I • Origin</span>
+          </div>
+          <h3>Zero Borrowed Code</h3>
+          <p>
+            Every line of structure, physics, and logic in this repository is forged from scratch. No copied templates, no bloated frameworks—pure sovereign craftsmanship.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <span class="card-kicker">Pillar II • Fleet Sync</span>
+          </div>
+          <h3>TRTT VOYAGE Ecosystem</h3>
+          <p>
