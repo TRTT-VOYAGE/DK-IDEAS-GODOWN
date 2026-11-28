@@ -275,12 +275,13 @@
   <div class="card">
     <div class="kicker" style="color:var(--gold);">LIVE CONSTELLATION ENGINE</div>
     <h2>Launch an Idea Star</h2>
-    <p>Add a dream or milestone to save it permanently in your personal orbit.</p>
+    <p>Add a dream or milestone to save it in this browser on this device.</p>
     <form class="spark-row" id="form">
       <input type="text" id="inp" placeholder="e.g., Heart Display Sync..." maxlength="36" required />
       <button type="submit">Ignite</button>
     </form>
     <div class="tags" id="tags"></div>
+    <p id="storage-status" role="status" aria-live="polite" style="margin-top:0.65rem;font-size:0.72rem;color:var(--text-muted);"></p>
   </div>
 
   <div class="card">
@@ -303,3 +304,116 @@
     const DATA = {
       core:     { k: 'CENTRAL SOVEREIGN CORE', c: '#ff5500', t: 'Ashes Fall Command Center', d: 'The gravitational heart of the repository. Clean code and pure geometry that endure across every device.' },
       learning: { k: 'ORBIT I • KNOWLEDGE',    c: '#c084fc', t: 'Learning Universe',         d: 'Open-source mastery with zero black boxes—every line is readable and built to teach.' },
+      ideas:    { k: 'ORBIT II • IMAGINATION', c: '#e2b857', t: 'Idea Constellation', d: 'Capture original ideas as small stars in a personal, browser-local constellation.' },
+      build:    { k: 'ORBIT III • CREATION',    c: '#38bdf8', t: 'Zero-Dependency Forge', d: 'Turn learning and ideas into self-contained projects using readable, dependency-free code.' },
+      fleet:    { k: 'ORBIT IV • CONNECTION',   c: '#34d399', t: 'TRTT Voyage Fleet', d: 'Connect the Ashes Fall King forge with the wider TRTT Voyage ecosystem.' }
+    };
+
+    const STORAGE_KEY = 'ashes-fall-king-idea-stars-v1';
+    const MAX_STARS = 12;
+    const form = document.getElementById('form');
+    const input = document.getElementById('inp');
+    const tags = document.getElementById('tags');
+    const storageStatus = document.getElementById('storage-status');
+    let stars = [];
+
+    function setStatus(message) {
+      if (storageStatus) storageStatus.textContent = message;
+    }
+
+    function pick(key) {
+      if (!Object.prototype.hasOwnProperty.call(DATA, key)) return;
+      const item = DATA[key];
+      document.getElementById('kicker').textContent = item.k;
+      document.getElementById('title').textContent = item.t;
+      document.getElementById('desc').textContent = item.d;
+      document.getElementById('kicker').style.color = item.c;
+      document.querySelectorAll('.uni-btn').forEach((button) => {
+        const active = button.dataset.k === key;
+        button.classList.toggle('active', active);
+        button.setAttribute('aria-pressed', String(active));
+      });
+    }
+
+    function readStars() {
+      try {
+        const saved = window.localStorage.getItem(STORAGE_KEY);
+        if (!saved) return [];
+        const parsed = JSON.parse(saved);
+        if (!Array.isArray(parsed)) return [];
+        return parsed
+          .filter((value) => typeof value === 'string')
+          .map((value) => value.trim().slice(0, 36))
+          .filter(Boolean)
+          .slice(0, MAX_STARS);
+      } catch (error) {
+        setStatus('Browser storage is unavailable. New stars will remain only until this page is closed.');
+        return [];
+      }
+    }
+
+    function saveStars() {
+      try {
+        window.localStorage.setItem(STORAGE_KEY, JSON.stringify(stars));
+        setStatus('Saved in this browser on this device. Browser data clearing may remove these stars.');
+        return true;
+      } catch (error) {
+        setStatus('Could not save to browser storage. Stars remain visible until this page is closed.');
+        return false;
+      }
+    }
+
+    function renderStars() {
+      tags.replaceChildren();
+      stars.forEach((star, index) => {
+        const tag = document.createElement('button');
+        tag.type = 'button';
+        tag.className = 'tag';
+        tag.textContent = star + ' ×';
+        tag.title = 'Remove this idea star';
+        tag.setAttribute('aria-label', 'Remove idea star: ' + star);
+        tag.addEventListener('click', () => {
+          stars.splice(index, 1);
+          saveStars();
+          renderStars();
+        });
+        tags.appendChild(tag);
+      });
+    }
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const value = input.value.trim().slice(0, 36);
+      if (!value) {
+        input.focus();
+        return;
+      }
+      if (stars.some((star) => star.toLowerCase() === value.toLowerCase())) {
+        setStatus('That idea star is already in your constellation.');
+        input.focus();
+        return;
+      }
+      if (stars.length >= MAX_STARS) {
+        setStatus('Your constellation is full. Remove a star before adding another.');
+        return;
+      }
+      stars.push(value);
+      saveStars();
+      renderStars();
+      input.value = '';
+      input.focus();
+    });
+
+    document.querySelectorAll('.uni-btn').forEach((button) => {
+      button.setAttribute('aria-pressed', String(button.classList.contains('active')));
+    });
+
+    stars = readStars();
+    renderStars();
+    if (!storageStatus.textContent) {
+      setStatus('Stars are stored locally in this browser only—not synced to an account or cloud.');
+    }
+    pick('core');
+  </script>
+</body>
+</html>
