@@ -39,3 +39,14 @@ This is not a formal GitHub repository ownership transfer. Source repositories r
 - Automated tests: NOT TESTED.
 - Deployments and runtime behavior: NOT TESTED.
 - Merge: NOT AUTHORIZED by this approval; WAITING FOR OWNER after PR diff review.
+
+
+## Execution and PR verification addendum — 2026-12-04
+
+- Feature branch commit: `7d175a5712f044b917db878134e4d772e7f8984e` (initial snapshot commit; followed by this verification-record append).
+- Destination branch tree: all 31 expected changed paths and blob SHAs matched the planned snapshot; no unexpected paths were added by this batch.
+- Remote read-back: PASS — all 31 changed files were fetched from the destination branch after the snapshot commit.
+- Pull request: [#11 — Snapshot next five owner-approved public repositories](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ASHES-FALL-KING/pull/11).
+- PR state at verification: OPEN, merged=false, mergeable=true; 31 changed files, 1,895 additions, 0 deletions.
+- Automated tests: NOT TESTED during this migration. No deployment or runtime integration was attempted.
+- Merge: WAITING FOR OWNER; no merge was performed.
