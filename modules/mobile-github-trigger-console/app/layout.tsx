@@ -1,0 +1,3 @@
+import type {Metadata} from "next";import "./globals.css";
+export const metadata:Metadata={title:"Mobile GitHub Trigger Console | TRTT Voyage",description:"A mobile-first launchpad for reviewing TRTT Voyage GitHub repositories and pull requests.",robots:{index:false,follow:false}};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body>{children}</body></html>;}
