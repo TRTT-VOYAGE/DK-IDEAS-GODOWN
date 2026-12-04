@@ -1,0 +1,121 @@
+# Diamond Raja & Diamond King — Human–AI Project Journal
+
+**A human–AI collaboration project with a SaaS product direction.**
+
+This repository began with a real working question: how can a person and an AI assistant preserve project context, decisions, lessons, evidence, and progress in a structured way—without exposing private conversations or losing important history?
+
+The answer is being explored here as both a public learning journey and the product foundation for a future SaaS workspace.
+
+> **ONE TEAM. ONE VISION. ONE JOURNEY.**
+
+## Project identity
+
+- **Founder / human project owner:** Abu Taher — known in this project as **Diamond Raja**.
+- **AI collaborator:** **Diamond King**, an AI assistant powered by ChatGPT. It supports research, planning, drafting, technical analysis, and documentation; it is not a human founder, employee, or legal entity.
+- **Project:** Diamond Raja & Diamond King — Human–AI Project Journal.
+- **Working product direction:** a SaaS workspace for structured human–AI project memory, decision records, evidence, and learning journals. Product name and scope remain subject to validation.
+- **Origin ecosystem:** TRTT Voyage.
+- **Website:** https://trttvoyage.com
+- **Command Center:** [Diamond King Command Center](https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6)
+
+## Why it was created
+
+Important work is often scattered across chats, documents, task boards, and repositories. Decisions lose their context, lessons are repeated, and teams struggle to distinguish verified progress from assumptions. Raw chat exports create additional privacy and noise problems.
+
+This project explores a safer, more useful approach: turn meaningful collaboration into organized, searchable, evidence-linked project knowledge that people can review, own, export, and share selectively.
+
+## What it is today — and what it is not
+
+**Today:** a public, curated project journal and product-planning repository. It contains project origin, collaboration roles, principles, learning chapters, and an evolving SaaS roadmap.
+
+**Not yet:** a deployed SaaS, a working multi-user application, an automated chat-ingestion service, or a subscription business. No customers, revenue, integrations, security certification, or production readiness are claimed.
+
+## Product concept
+
+See [Product Overview](PRODUCT-OVERVIEW.md) for the problem, users, proposed capabilities, and product boundaries. See [SaaS Roadmap](SAAS-ROADMAP.md) for staged validation and delivery.
+
+The product should help users:
+- Capture project decisions with context, owners, dates, and evidence.
+- Turn useful human–AI work into curated knowledge rather than indiscriminate transcripts.
+- Track milestones, lessons, risks, and next actions across projects.
+- Control what stays private, what is shared with a team, and what becomes public.
+- Export their records in portable formats and retain ownership of their data.
+
+## People, roles, and accountability
+
+- **Abu Taher / Diamond Raja:** founder, human owner, product direction, and final decision-maker.
+- **Diamond King / ChatGPT:** AI collaborator for analysis, documentation, planning, and implementation assistance. AI output must be checked; the AI does not hold ownership or make binding decisions.
+- **Future contributors:** may participate under clear attribution, consent, and least-privilege access. No contributor is implied to have joined unless recorded.
+
+Read [Team & Project Origin](TEAM-AND-ORIGIN.md).
+
+## Repository guide
+
+- [Team & Project Origin](TEAM-AND-ORIGIN.md)
+- [Product Overview](PRODUCT-OVERVIEW.md)
+- [Project Rules](PROJECT-RULES.md)
+- [Master Franchise Vision](MASTER-FRANCHISE-VISION.md)
+- [SaaS Architecture Blueprint](MASTER-FRANCHISE-ARCHITECTURE.md)
+- [SaaS Roadmap](SAAS-ROADMAP.md)
+- [Collaboration Record](COLLABORATION-RECORD.md)
+- [Journal Rules](JOURNAL-RULES.md)
+- [Privacy & Security](PRIVACY-AND-SECURITY.md)
+- [Chapters](chapters/)
+- [Changelog](CHANGELOG.md)
+
+## Principles
+
+Evidence before claims. Privacy by design. Human ownership. Transparent AI attribution. Portable data. Accessible, practical tools. Preserve history and correct mistakes openly.
+
+## Journal and synchronization limits
+
+This repository is curated, not a raw live-chat dump. Diamond King does not have automatic access to every ChatGPT conversation. GitHub Actions or a scheduled task cannot independently read private chats. Chapters are prepared from context and evidence available during an authorized working session; automatic daily chat synchronization is not claimed.
+
+## Status
+
+**Stage: concept and documentation.** SaaS feasibility, user validation, MVP design, implementation, security review, hosting, and commercial model remain to be tested. The roadmap records these as future work, not completed features.
+
+---
+*Public project record maintained by Abu Taher (Diamond Raja), with AI-assisted contributions from Diamond King (ChatGPT).*
+
+
+## Visual design prototype
+
+The first visual concept for the three-universe experience is available here:
+
+- [Open the Master Franchise visual prototype](design/index.html)
+- [Visual Design System](DESIGN-SYSTEM.md)
+- [Design Review & Verification](DESIGN-REVIEW.md)
+
+The prototype is a static, responsive front-end concept with illustrative sample data. It is not a deployed SaaS and has no backend, authentication, persistence, or live integrations.
+
+
+## Diamond King Learning Journey — Free for Everyone 👑💎
+
+**Learn → Imagine → Build → Share**
+
+> Go take what you need, build your own ship!
+
+The public learning journey is open for everyone to explore. Start with the [Free for Everyone mission](FREE-FOR-EVERYONE.md), then use the repository's lessons, project records, and design resources to learn, imagine, build, and share your own work.
+
+**Access is free; third-party licences still apply.** Give attribution where required, respect privacy and copyright, and distinguish verified results from examples and experiments.
+
+[Explore the TRTT-VOYAGE GitHub organization](https://github.com/TRTT-VOYAGE).
+
+
+## Start the free learning journey
+
+New here? Follow the practical [Start Here learning path](START-HERE.md): Learn → Imagine → Build → Share. It includes four exercises, completion evidence, and a reusable project-record template. No paid course or special software is required.
+
+
+## Diamond King connected project bridge
+
+This Learning Journey is one module in the DR-TRTT-OPS-001 ecosystem coordinated by [Diamond King Command Center](https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6). The connected [TRTT Voyage Travelpayout hub](https://github.com/TRTT-VOYAGE/Travelpayout) owns its separate travel partner catalog. See [the bridge guide](docs/DIAMOND-KING-BRIDGE-001.md) for repository roles, shared record fields and synchronization limits.
+
+
+The connected [Amazon Picks hub](https://github.com/TRTT-VOYAGE/AMAZON) owns its separate six-item approved product catalog; see the [four-repository bridge guide](docs/DIAMOND-KING-BRIDGE-001.md).
+
+
+## Validate the problem before building
+
+Use the [Problem Validation Starter](PROBLEM-VALIDATION-STARTER.md) to test the project hypotheses through voluntary, non-sensitive discovery interviews. It is a proposed method only; no external interviews or validation are claimed.
