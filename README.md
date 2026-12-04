@@ -76,3 +76,8 @@ Just as **Diamond King Master Franchise** unites learning, ideas, SaaS creation,
 **Forged by Taher Md. Abu (TRTT VOYAGE) × Gemini Node**
 
 </div>
+
+
+## 🔥 RISE FROM ASHES STUDIO — Migrated Module
+
+A preserved content snapshot of [TRTT-VOYAGE-RISE-FROM-ASHES-STUDIO](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-RISE-FROM-ASHES-STUDIO) lives at [`modules/rise-from-ashes-studio/`](modules/rise-from-ashes-studio/). The original source repository remains unchanged. This is a file snapshot, not a transfer of the source commit history. The nested Blogger workflow is archived reference material and is not active in this destination repository; no Blogger secrets or live publishing configuration were transferred.
