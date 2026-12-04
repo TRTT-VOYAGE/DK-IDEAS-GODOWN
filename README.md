@@ -21,7 +21,7 @@
 
 **DR-DK Ideas Godown** is the private warehouse for ideas, research references, reusable patterns and preserved repository snapshots. Its purpose is to help the Owner review, classify and develop concepts before any selected idea is promoted into an independently governed product or project.
 
-This repository is not the DR-DK SOVEREIGN AI OS, not the independent Diamond King Command Center, and not an autonomous deployment or publishing service. It does not grant permission to modify source repositories or production systems.
+This repository is the private intake and preservation layer. **DR-DK SOVEREIGN AI OS 👑💎** is the governance and orchestration layer that reviews selected ideas and routes approved work into independent implementation repositories, showroom candidates and blog/theme work. The Diamond King Command Center remains an owner-facing control and memory workspace. This warehouse is not an autonomous deployment or publishing service. It does not grant permission to modify source repositories or production systems.
 
 The warehouse may contain original work, third-party reference material, forks or imported snapshots. A copy in this repository does **not** make upstream work original TRTT work. Preserve each source's licence, copyright notices, attribution and provenance; check compatibility before reuse or commercial distribution.
 
@@ -32,16 +32,16 @@ The warehouse may contain original work, third-party reference material, forks o
 Ideas and references are reviewed here first. Only owner-selected, licence-compatible and sufficiently validated work should move into a separate implementation repository through an explicit, reviewable process:
 
 ```text
-                        [ 💡 IDEA UNIVERSE ]
+                        [ 💡 SOURCE & IDEA INTAKE ]
                       Chronicles • Raw Vision
                                  │
                                  ▼
-[ 📘 LEARNING UNIVERSE ] ◄── ( 👑 ASHES FALL ) ──► [ 🚀 BUILD UNIVERSE ]
-  Sovereign Codex            COMMAND CENTER          Zero-Dependency HTML
+[ 📘 LEARNING & EVIDENCE ] ◄── [ 👑 DR-DK OS-AI ] ──► [ 🚀 PRODUCT REPOSITORIES ]
+  Learning Journey          Govern • Approve • Audit     Tools • SaaS • News • Theme
                                  │
                                  ▼
-                      [ 🛡️ FLEET UNIVERSE ]
-                 Diamond King • Muse • TRTT Voyage
+                      [ 🛡️ VERIFIED SHOWROOM & BLOG ]
+                 TRTT Voyage • Evidence • Release Records
 ```
 
 ---
@@ -74,8 +74,8 @@ This README does not claim that GitHub Pages is enabled or that any module is de
 
 > *"One Team. One Vision. One Journey."*
 
-- **DR-DK SOVEREIGN AI OS** — governed orchestration, policies and repository registry.
-- **Diamond King Command Center** — independent owner-control desk and append-only project memory.
+- **DR-DK SOVEREIGN AI OS** — central governance, provenance checks, approval gates, automation and repository registry.
+- **Diamond King Command Center** — owner-facing control desk and append-only project memory, working alongside OS-AI.
 - **Learning Journey** — public learning resources and curated project documentation.
 - **DR-DK Ideas Godown (this repository)** — private ideas, reference material and preserved snapshots.
 - **TRTT product repositories** — separate implementation and release locations, each with its own owner review.
@@ -115,6 +115,20 @@ Do not treat an absent licence as permission to reuse. Keep imported snapshots i
 ## Promotion gate
 
 Promote an item only after the Owner selects it, its source and licence have been reviewed, its intended product has a separate repository and scope, and the implementation plan includes security and validation requirements. Promotion means a separately reviewed copy or implementation—not a silent overwrite, ownership transfer or deletion of the source.
+
+
+## T-4 preservation and promotion rules
+
+1. **Owner repositories first:** maintain accurate README files for first-party repositories, clearly stating each repository's purpose, current state, governance and release boundaries.
+2. **Forks stay unchanged:** preserve forked source repositories as read-only content snapshots in isolated `modules/forked/<source-repo>/` folders. Do not rename, reformat, refactor, normalize line endings, remove files or rewrite imported source content. Add provenance and migration records outside the imported source tree.
+3. **Provenance is mandatory:** record source URL, upstream parent, fork flag, source default branch and commit SHA, file count, license and copyright/NOTICE files. If a license is missing or unclear, preserve for reference only and mark reuse **BLOCKED — LICENCE REVIEW**.
+4. **OS-AI decides promotion:** the Godown stores source snapshots and candidate ideas; OS-AI evaluates them, checks duplicates and risks, and issues a scoped implementation plan. A snapshot is not a product.
+5. **Showroom admission:** only tested, documented and independently verified products receive a live label. Keep idea, prototype, preview and live status distinct.
+6. **Blog and theme:** retain canonical source files and dated backups; test theme imports in a staging blog before any production change. News must have credible source links, dates and editorial review.
+7. **Resilience:** GitHub is the source repository platform in this workflow. GitLab mirrors, Cloudflare routing and Vercel deployments must be configured and verified per project; do not claim a backup or live deployment until a successful read-back or health check proves it.
+8. **Security:** never copy secrets into the warehouse, public READMEs or migration records. Keep private repository contents private.
+
+Imported fork contents must remain byte-for-byte unchanged. If a destination requires metadata, store it beside the snapshot (for example `MIGRATION-RECORD.md`) rather than editing upstream files.
 
 ## Private access reminder
 
