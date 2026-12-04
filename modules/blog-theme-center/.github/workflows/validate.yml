@@ -1,0 +1,35 @@
+name: Validate TRTT Voyage Blogger Package
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: trtt-blog-package-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate source package
+        run: python scripts/validate_blog_package.py
+      - name: Validate every Blogger HTML draft offline
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          drafts=(blog/drafts/*.html)
+          if [ ${#drafts[@]} -eq 0 ]; then
+            echo "No Blogger HTML drafts to validate."
+          else
+            for file in "${drafts[@]}"; do
+              python scripts/create_blogger_html_draft.py --validate-only "$file"
+            done
+          fi
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v

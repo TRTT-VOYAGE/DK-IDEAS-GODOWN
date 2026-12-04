@@ -1,0 +1,1108 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:defaultwidgetversion='2' b:layoutsVersion='3' b:responsive='true' b:templateVersion='2.0.0' expr:dir='data:blog.languageDirection' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+  <b:include data='blog' name='all-head-content'/>
+  <meta content='width=device-width, initial-scale=1' name='viewport'/>
+  <meta content='#11152D' name='theme-color'/>
+  <title><data:view.title.escaped/></title>
+  <b:skin><![CDATA[
+:root{--trtt-pink:#E98BAF;--trtt-piyaji:#B77991;--trtt-gold:#D6A542;--trtt-midnight:#11152D;--trtt-white:#FFFFFF;--trtt-cyan:#67E8F9;--trtt-diamond:#FFD700;--trtt-width:1180px;--trtt-page-bg:#FFFFFF;--trtt-page-text:#11152D;--trtt-card-bg:#FFFFFF;--trtt-card-border:rgba(183,121,145,.38)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--trtt-page-bg);color:var(--trtt-page-text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--trtt-piyaji);text-decoration:none}
+a:hover,a:focus{color:var(--trtt-midnight);text-decoration:underline}
+img{max-width:100%;height:auto}
+#trtt-shell{max-width:var(--trtt-width);margin:auto;padding:0 20px}
+#trtt-top{background:var(--trtt-midnight);color:var(--trtt-white);border-bottom:3px solid var(--trtt-gold)}
+#trtt-brand{padding:28px 0 22px}
+#trtt-brand h1,#trtt-brand .title{margin:0;color:var(--trtt-white);font:700 clamp(28px,5vw,48px)/1.12 Georgia,serif}
+#trtt-brand .description{margin:10px 0 0;color:var(--trtt-pink);font-size:14px;letter-spacing:.04em}
+#trtt-menu{background:var(--trtt-midnight);border-top:1px solid rgba(255,255,255,.16)}
+#trtt-menu ul{display:flex;flex-wrap:nowrap;gap:8px 22px;list-style:none;margin:0;padding:13px 0;overflow-x:auto;white-space:nowrap;scrollbar-width:thin}
+#trtt-menu a{color:var(--trtt-white);font-weight:700}
+#trtt-menu a:hover{color:var(--trtt-diamond)}
+#trtt-hero{margin:26px auto 30px;padding:clamp(24px,5vw,48px);background:var(--trtt-midnight);border:1px solid var(--trtt-gold);border-radius:18px;color:var(--trtt-white)}
+#trtt-hero .kicker{color:var(--trtt-gold);font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+#trtt-hero h2{max-width:900px;margin:10px 0;color:var(--trtt-white);font:700 clamp(30px,5vw,58px)/1.08 Georgia,serif}
+#trtt-hero p{max-width:760px;margin:12px 0 0;color:var(--trtt-pink);font-weight:600}
+#trtt-main-grid{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:30px;align-items:start}
+#main-wrapper,#sidebar-wrapper{min-width:0}
+.widget{margin:0 0 24px}
+.widget-title,.widget h2{font-size:18px;color:var(--trtt-piyaji)}
+.post-outer,.post,.post-card{padding:22px;margin:0 0 22px;background:var(--trtt-white);border:1px solid rgba(183,121,145,.38);border-top:3px solid var(--trtt-pink);border-radius:14px;box-shadow:0 8px 26px rgba(17,21,45,.06)}
+.post-title,.post-title a{color:var(--trtt-midnight);font:700 clamp(23px,3vw,34px)/1.2 Georgia,serif}
+.post-body{overflow-wrap:anywhere}
+.post-body img{border-radius:12px}
+.post-labels a,.label-size a{display:inline-block;margin:3px;padding:4px 9px;background:var(--trtt-pink);border-radius:999px;color:var(--trtt-midnight);font-size:12px;font-weight:700}
+#sidebar-wrapper{padding-top:6px}
+#footer-wrapper{margin-top:45px;background:var(--trtt-midnight);color:var(--trtt-white);border-top:3px solid var(--trtt-gold)}
+#footer-wrapper a{color:var(--trtt-pink)}
+#footer-wrapper .widget-title,#footer-wrapper h2{color:var(--trtt-gold)}
+#trtt-footer-links{display:flex;flex-wrap:wrap;gap:12px 22px;padding:20px 0 28px;border-top:1px solid rgba(255,255,255,.18)}
+#trtt-footer-links a{font-weight:700}
+#trtt-footer-motto{padding:18px 0;color:var(--trtt-pink);font-size:13px}
+#PageList1,#Profile1{display:none!important}#ReportAbuse1{display:block}
+#thinking-room-separate{display:none}
+@media(max-width:820px){#trtt-main-grid{grid-template-columns:1fr}#sidebar-wrapper{border-top:1px solid rgba(183,121,145,.3);padding-top:22px}}
+@media(max-width:560px){#trtt-shell{padding:0 14px}#trtt-menu ul{gap:10px 16px;overflow-x:auto;white-space:nowrap}#trtt-hero{margin:18px auto 22px;padding:24px 18px}.post-outer,.post,.post-card{padding:17px}}
+  ]]>
+/* TRTT Voyage page/catalog components */
+.trtt-page{max-width:980px;margin:26px auto 44px;color:var(--trtt-midnight)}
+.trtt-page h1{font:700 clamp(30px,5vw,48px)/1.12 Georgia,serif;margin:8px 0 14px}
+.trtt-page h2{font:700 clamp(22px,3vw,30px)/1.2 Georgia,serif;color:var(--trtt-midnight);margin:34px 0 14px}
+.trtt-page h3{font-size:18px;margin:0 0 8px}
+.trtt-eyebrow{color:var(--trtt-piyaji);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.trtt-page-hero{padding:clamp(24px,5vw,42px);border:1px solid var(--trtt-gold);border-radius:18px;background:var(--trtt-midnight);color:var(--trtt-white)}
+.trtt-page-hero p{color:var(--trtt-pink);max-width:760px}
+.trtt-disclosure{padding:14px 16px;border-left:4px solid var(--trtt-gold);background:#fff8e8;color:var(--trtt-midnight);border-radius:8px;font-size:14px}
+.trtt-category-nav{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.trtt-category-nav a,.trtt-page .trtt-action{display:inline-flex;align-items:center;padding:9px 14px;border-radius:999px;background:var(--trtt-midnight);color:#fff;font-weight:700}
+.trtt-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.trtt-partner-card{padding:18px;border:1px solid rgba(183,121,145,.45);border-top:3px solid var(--trtt-pink);border-radius:14px;background:#fff;box-shadow:0 6px 20px rgba(17,21,45,.05)}
+.trtt-partner-card p{color:#555;margin:8px 0 14px}
+.trtt-partner-card a{font-weight:800;color:var(--trtt-midnight);text-decoration:underline;text-decoration-color:var(--trtt-gold);text-underline-offset:3px}
+.trtt-page .trtt-smallprint{font-size:13px;color:#625b60}
+.trtt-page a:focus-visible,#trtt-menu a:focus-visible,#trtt-footer-links a:focus-visible{outline:3px solid var(--trtt-cyan);outline-offset:3px;border-radius:4px}
+@media(max-width:620px){.trtt-card-grid{grid-template-columns:1fr}.trtt-page{margin:18px auto 30px}.trtt-category-nav a{font-size:13px}}
+
+  
+/* Command Center Diamond Horizon refinements */
+.trtt-theme-controls{display:flex;justify-content:flex-end;padding:0 0 12px}
+#trtt-theme-toggle{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:8px 14px;border:1px solid var(--trtt-gold);border-radius:999px;background:transparent;color:var(--trtt-white);font:700 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;cursor:pointer}
+#trtt-theme-toggle:hover{background:rgba(255,255,255,.1)}
+#trtt-theme-toggle:focus-visible,.trtt-discover-card:focus-visible,.trtt-hero-actions a:focus-visible,#trtt-footer-links a:focus-visible,.trtt-footer-page-links a:focus-visible{outline:3px solid var(--trtt-cyan);outline-offset:3px}
+#trtt-hero .trtt-hero-motto{margin-top:5px;color:var(--trtt-gold);font-weight:800;letter-spacing:.04em}
+.trtt-hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.trtt-hero-actions a{display:inline-flex;align-items:center;padding:10px 15px;border:1px solid var(--trtt-pink);border-radius:999px;color:var(--trtt-white);font-weight:800}
+.trtt-hero-actions a:hover{background:var(--trtt-pink);color:var(--trtt-midnight);text-decoration:none}
+#trtt-discover{margin:24px auto 34px}
+#trtt-discover h2{margin:0 0 14px;color:var(--trtt-page-text);font:700 clamp(22px,3vw,30px)/1.2 Georgia,serif}
+.trtt-discover-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.trtt-discover-card{display:flex;min-height:112px;flex-direction:column;justify-content:center;gap:6px;padding:18px;border:1px solid var(--trtt-card-border);border-top:3px solid var(--trtt-pink);border-radius:14px;background:var(--trtt-card-bg);color:var(--trtt-page-text);box-shadow:0 6px 20px rgba(17,21,45,.05)}
+.trtt-discover-card strong{font:700 20px/1.2 Georgia,serif}
+.trtt-discover-card span{font-size:13px;line-height:1.45}
+.trtt-discover-card:hover{border-color:var(--trtt-gold);text-decoration:none;transform:translateY(-1px)}
+.trtt-footer-page-links{display:flex;flex-wrap:wrap;gap:10px 20px;padding:14px 0;border-top:1px solid rgba(255,255,255,.18)}
+.trtt-footer-page-links a{color:var(--trtt-white);font-weight:700}
+.trtt-footer-note{padding:0 0 20px;color:var(--trtt-pink);font-size:12px}
+html[data-trtt-theme='dark']{color-scheme:dark;--trtt-page-bg:#11152D;--trtt-page-text:#FFFFFF;--trtt-card-bg:#1B2140;--trtt-card-border:rgba(233,139,175,.42)}
+html[data-trtt-theme='dark'] .post-outer,html[data-trtt-theme='dark'] .post,html[data-trtt-theme='dark'] .post-card,html[data-trtt-theme='dark'] .trtt-partner-card{background:var(--trtt-card-bg);border-color:var(--trtt-card-border);color:var(--trtt-page-text)}
+html[data-trtt-theme='dark'] .post-title,html[data-trtt-theme='dark'] .post-title a,html[data-trtt-theme='dark'] .trtt-page,html[data-trtt-theme='dark'] .trtt-page h1,html[data-trtt-theme='dark'] .trtt-page h2,html[data-trtt-theme='dark'] #trtt-discover h2{color:var(--trtt-page-text)}
+html[data-trtt-theme='dark'] .trtt-partner-card p,html[data-trtt-theme='dark'] .trtt-page .trtt-smallprint,html[data-trtt-theme='dark'] .trtt-discover-card span{color:#E8E8F0}
+html[data-trtt-theme='dark'] .trtt-disclosure{background:#242B4A;color:#FFFFFF;border-color:var(--trtt-gold)}
+@media(max-width:900px){.trtt-discover-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.trtt-discover-grid{grid-template-columns:1fr}.trtt-discover-card{min-height:84px}}
+
+
+/* Generation 2 mobile navigation and visible search */
+#trtt-menu-toggle{display:none;align-items:center;gap:8px;margin:10px 0;padding:10px 14px;border:1px solid var(--trtt-gold);border-radius:8px;background:transparent;color:var(--trtt-white);font:700 14px/1.2 system-ui,sans-serif;cursor:pointer}
+#trtt-menu-toggle:focus-visible,#trtt-site-search:focus-visible,.trtt-search-submit:focus-visible{outline:3px solid var(--trtt-cyan);outline-offset:3px}
+#trtt-navigation-content{display:block}
+.trtt-site-search{display:flex;align-items:center;gap:8px;padding:0 0 12px;max-width:620px}
+.trtt-search-label{color:var(--trtt-white);font-size:13px;font-weight:700}
+#trtt-site-search{flex:1;min-width:160px;padding:10px 12px;border:1px solid var(--trtt-piyaji);border-radius:8px;background:var(--trtt-white);color:var(--trtt-midnight);font:inherit}
+.trtt-search-submit{padding:10px 15px;border:1px solid var(--trtt-gold);border-radius:8px;background:var(--trtt-gold);color:var(--trtt-midnight);font-weight:800;cursor:pointer}
+.trtt-journal-links{display:flex;flex-wrap:wrap;gap:10px 18px;margin:12px 0;color:var(--trtt-white)}
+.trtt-journal-links a{color:var(--trtt-pink);font-weight:700}
+@media(max-width:640px){
+ #trtt-menu-toggle{display:inline-flex}
+ #trtt-navigation-content{display:none}
+ #trtt-navigation-content.is-open{display:block}
+ #trtt-menu ul{display:flex;flex-direction:column;align-items:stretch;gap:0;overflow:visible;white-space:normal;padding:4px 0 10px}
+ #trtt-menu li{border-top:1px solid rgba(255,255,255,.14);padding:8px 0}
+ .trtt-site-search{display:grid;grid-template-columns:1fr auto;gap:7px;padding:8px 0 14px}
+ .trtt-search-label{grid-column:1/-1}
+ #trtt-site-search{width:100%;min-width:0}
+}
+
+
+/* Generation 3 — Sovereign OS public showcase, preserving the Diamond Horizon foundation */
+.trtt-sovereign-hero{position:relative;overflow:hidden}
+.trtt-sovereign-hero:before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:var(--trtt-gold)}
+.trtt-sovereign-hero .kicker{letter-spacing:.13em}
+.trtt-sovereign-hero #trtt-hero-title{max-width:900px;font-size:clamp(30px,5.5vw,54px);line-height:1.04}
+.trtt-sovereign-hero .trtt-hero-lead{margin:8px 0;color:var(--trtt-pink);font-weight:800;font-size:clamp(15px,2vw,20px)}
+.trtt-hero-actions .trtt-hero-primary{background:var(--trtt-pink);border-color:var(--trtt-pink);color:var(--trtt-midnight)}
+.trtt-hero-actions .trtt-hero-primary:hover{background:var(--trtt-gold);border-color:var(--trtt-gold)}
+#trtt-live-command{margin:26px auto 38px;padding:clamp(18px,3vw,30px);border:1px solid rgba(214,165,66,.5);border-radius:20px;background:linear-gradient(135deg,#11152D 0%,#1B2140 100%);color:#FFFFFF;box-shadow:0 16px 38px rgba(17,21,45,.16)}
+.trtt-live-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:20px}
+.trtt-live-kicker{margin:0 0 8px;color:#D6A542;font-size:11px;font-weight:900;letter-spacing:.15em}
+#trtt-live-title{margin:0 0 8px;color:#FFFFFF;font:700 clamp(24px,3.5vw,34px)/1.12 Georgia,serif}
+.trtt-live-heading p:not(.trtt-live-kicker){max-width:650px;margin:0;color:#FFFFFF;opacity:.86;line-height:1.55}
+.trtt-live-repo-link{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 15px;border:1px solid #D6A542;border-radius:999px;color:#FFFFFF;font-weight:800}
+.trtt-live-repo-link:hover{background:#D6A542;color:#11152D;text-decoration:none}
+.trtt-live-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.trtt-live-card{display:flex;min-width:0;min-height:142px;flex-direction:column;align-items:flex-start;gap:10px;padding:17px;border:1px solid rgba(183,121,145,.55);border-top:3px solid #E98BAF;border-radius:14px;background:rgba(255,255,255,.07)}
+.trtt-live-label{color:#D6A542;font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
+.trtt-live-card strong{color:#FFFFFF;font-size:16px;line-height:1.4;overflow-wrap:anywhere}
+.trtt-live-card a{margin-top:auto;color:#E98BAF;font-size:13px;font-weight:800;text-underline-offset:3px}
+.trtt-live-updated{margin:15px 0 0;color:#FFFFFF;opacity:.75;font-size:12px;line-height:1.5}
+.trtt-live-card a:focus-visible,.trtt-live-repo-link:focus-visible{outline:3px solid #67E8F9;outline-offset:3px}
+@media(max-width:760px){.trtt-live-heading{align-items:flex-start;flex-direction:column}.trtt-live-grid{grid-template-columns:1fr}.trtt-live-card{min-height:112px}}
+@media(max-width:560px){#trtt-live-command{margin:18px auto 28px;padding:17px;border-radius:15px}.trtt-sovereign-hero #trtt-hero-title{font-size:clamp(28px,9vw,40px)}.trtt-hero-actions{display:grid;grid-template-columns:1fr}.trtt-hero-actions a{justify-content:center;text-align:center;min-height:44px}}
+@media(prefers-reduced-motion:reduce){.trtt-discover-card:hover{transform:none}}
+
+</b:skin>
+</head>
+<body>
+  <div id='trtt-top'>
+    <div id='trtt-shell'>
+      <b:section id='header' class='header' maxwidgets='1' showaddelement='no'>
+        <b:widget id='Header1' type='Header' title='TRTT Voyage' locked='true' version='2' visible='true'>
+          <b:includable id='main'>
+            <div id='trtt-brand'>
+              <b:if cond='data:useImage'><a expr:href='data:blog.homepageUrl'><img expr:alt='data:title' expr:src='data:sourceUrl'/></a><b:else/><h1><a expr:href='data:blog.homepageUrl'><data:title/></a></h1></b:if>
+              <b:if cond='data:description'><p class='description'><data:description/></p></b:if>
+            </div>
+          </b:includable>
+        </b:widget>
+      </b:section>
+    </div>
+    <div id='trtt-menu'><div id='trtt-shell'>
+      <button id='trtt-menu-toggle' type='button' aria-controls='trtt-navigation-content' aria-expanded='false'>Open menu</button>
+      <div id='trtt-navigation-content'>
+        <b:section id='navigation' class='navigation' maxwidgets='1' showaddelement='no'>
+          <b:widget id='LinkList74' type='LinkList' title='Main Navigation' locked='true' version='2' visible='true'>
+            <b:widget-settings>
+              <b:widget-setting name='sorting'>NONE</b:widget-setting>
+              <b:widget-setting name='text-0'>Home</b:widget-setting><b:widget-setting name='link-0'>/</b:widget-setting>
+              <b:widget-setting name='text-1'>News</b:widget-setting><b:widget-setting name='link-1'>/search/label/TRTT%20News24BD</b:widget-setting>
+              <b:widget-setting name='text-2'>Travel</b:widget-setting><b:widget-setting name='link-2'>/search?q=travel</b:widget-setting>
+              <b:widget-setting name='text-3'>AI</b:widget-setting><b:widget-setting name='link-3'>/search/label/AI</b:widget-setting>
+              <b:widget-setting name='text-4'>Tools</b:widget-setting><b:widget-setting name='link-4'>https://cocvghuj-trtt-news-bot.vercel.app/super-app</b:widget-setting>
+              <b:widget-setting name='text-5'>About</b:widget-setting><b:widget-setting name='link-5'>/p/about-us.html</b:widget-setting>
+            </b:widget-settings>
+            <b:includable id='main'><ul><b:loop values='data:links' var='link'><li><a expr:href='data:link.target'><data:link.name/></a></li></b:loop></ul></b:includable>
+          </b:widget>
+        </b:section>
+        <div class='trtt-theme-controls'><button id='trtt-theme-toggle' type='button' aria-label='Toggle dark and light theme' aria-pressed='false'>Use dark mode</button></div>
+      </div>
+      <form class='trtt-site-search' action='/search' method='get' role='search' aria-label='Search TRTT Voyage'>
+        <label class='trtt-search-label' for='trtt-site-search'>Search TRTT Voyage</label>
+        <input id='trtt-site-search' type='search' name='q' placeholder='Search articles and guides' autocomplete='off'/>
+        <button class='trtt-search-submit' type='submit'>Search</button>
+      </form>
+    </div></div>
+  </div>
+  <div id='trtt-shell'>
+    <b:if cond='data:view.isHomepage'>
+      <section id='trtt-hero' class='trtt-sovereign-hero' aria-labelledby='trtt-hero-title'>
+        <div class='kicker'>TRTT VOYAGE · DIAMOND KING × DIAMOND RAJA</div>
+        <h2 id='trtt-hero-title'>DR-DK SOVEREIGN AI OS</h2>
+        <p class='trtt-hero-lead'>Automated GitOps &amp; AI-Driven Workflow</p>
+        <p class='trtt-hero-lead'>Headless AI-Powered Content Pipeline</p>
+        <p>From Vision to Global Brand! Explore Beyond. Discover Everything.</p>
+        <p class='trtt-hero-motto'>ONE TEAM. ONE VISION. ONE JOURNEY.</p>
+        <div class='trtt-hero-actions'>
+          <a class='trtt-hero-primary' href='https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS' target='_blank' rel='noopener noreferrer'>Explore the GitHub workspace</a>
+          <a href='https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6' target='_blank' rel='noopener noreferrer'>Open Command Center</a>
+          <a href='/p/travel-booking.html'>Explore Travel Booking</a>
+          <a href='/p/amazon-picks.html'>Explore Amazon Picks</a>
+        </div>
+      </section>
+      <section id='trtt-discover' aria-labelledby='trtt-discover-title'>
+        <h2 id='trtt-discover-title'>Explore TRTT Voyage</h2>
+        <div class='trtt-discover-grid'>
+          <a class='trtt-discover-card' href='/search/label/TRTT%20News24BD'><strong>News</strong><span>Verified stories and useful updates</span></a>
+          <a class='trtt-discover-card' href='/search?q=travel'><strong>Travel</strong><span>Destinations, planning and travel services</span></a>
+          <a class='trtt-discover-card' href='/search/label/AI'><strong>AI</strong><span>Artificial intelligence and practical ideas</span></a>
+          <a class='trtt-discover-card' href='https://cocvghuj-trtt-news-bot.vercel.app/super-app' rel='noopener noreferrer'><strong>Tools</strong><span>TRTT Voyage digital tools</span></a>
+        </div>
+      </section>
+      <section id='trtt-live-command' aria-labelledby='trtt-live-title'>
+        <div class='trtt-live-heading'><div>
+          <p class='trtt-live-kicker'>BUILT IN PUBLIC · VERIFIED GITHUB SIGNALS</p>
+          <h2 id='trtt-live-title'>See the system at work</h2>
+          <p>GitHub is our engineering workspace. This page is the public window into verified project activity.</p>
+        </div><a class='trtt-live-repo-link' href='https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS' target='_blank' rel='noopener noreferrer'>View Sovereign OS on GitHub</a></div>
+        <div class='trtt-live-grid'>
+          <article class='trtt-live-card'><span class='trtt-live-label'>Latest OS commit</span><strong id='trtt-live-commit' aria-live='polite'>Loading public GitHub data…</strong><a id='trtt-live-commit-link' href='https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/commits/main' target='_blank' rel='noopener noreferrer'>Browse verified commits</a></article>
+          <article class='trtt-live-card'><span class='trtt-live-label'>Latest public workflow</span><strong id='trtt-live-ci' aria-live='polite'>Checking latest workflow…</strong><a id='trtt-live-ci-link' href='https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions' target='_blank' rel='noopener noreferrer'>Inspect workflow runs</a></article>
+          <article class='trtt-live-card'><span class='trtt-live-label'>Command Center open PRs</span><strong id='trtt-live-prs' aria-live='polite'>Checking open work…</strong><a id='trtt-live-prs-link' href='https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6/pulls' target='_blank' rel='noopener noreferrer'>Review the work queue</a></article>
+        </div>
+        <p class='trtt-live-updated' id='trtt-live-updated' aria-live='polite'>Public GitHub activity loads when available. No private data or credentials are requested.</p>
+      </section>
+    </b:if>
+    <div id='trtt-main-grid'>
+      <main id='main-wrapper'>
+        <b:section id='main' class='main' maxwidgets='1' showaddelement='no'>
+          <b:widget id='Blog1' locked='true' title='Posts' type='Blog' version='2' visible='true'>
+            <b:widget-settings>
+              <b:widget-setting name='showDateHeader'>false</b:widget-setting>
+              <b:widget-setting name='commentLabel'>Comments</b:widget-setting>
+              <b:widget-setting name='showShareButtons'>false</b:widget-setting>
+              <b:widget-setting name='authorLabel'>by</b:widget-setting>
+              <b:widget-setting name='showCommentLink'>true</b:widget-setting>
+              <b:widget-setting name='postLocationLabel'>Location: ব&#2494;&#2434;ল&#2494;দ&#2503;শ</b:widget-setting>
+              <b:widget-setting name='showAuthor'>true</b:widget-setting>
+              <b:widget-setting name='style.unittype'>TextAndImage</b:widget-setting>
+              <b:widget-setting name='timestampLabel'/>
+              <b:widget-setting name='reactionsLabel'/>
+              <b:widget-setting name='showAuthorProfile'>false</b:widget-setting>
+              <b:widget-setting name='style.layout'>1x1</b:widget-setting>
+              <b:widget-setting name='showLabels'>true</b:widget-setting>
+              <b:widget-setting name='showLocation'>false</b:widget-setting>
+              <b:widget-setting name='postLabelsLabel'>Tags</b:widget-setting>
+              <b:widget-setting name='showTimestamp'>true</b:widget-setting>
+              <b:widget-setting name='postsPerAd'>1</b:widget-setting>
+              <b:widget-setting name='showBacklinks'>false</b:widget-setting>
+              <b:widget-setting name='showInlineAds'>false</b:widget-setting>
+              <b:widget-setting name='showReactions'>false</b:widget-setting>
+            </b:widget-settings>
+            <b:includable id='main' var='this'>
+  <b:include name='status-message'/>
+  <div class='blog-posts hfeed container'>
+    <b:include name='postsLoop'/>
+  </div>
+  <b:include cond='data:view.isMultipleItems' name='pagination'/>
+  <b:include name='feedLinks'/>
+  <b:include name='messagesJs'/>
+</b:includable>
+            <b:includable id='aboutPostAuthor'>
+  <b:if cond='data:post.author.authorPhoto.image'>
+    <div class='about-author'><img class='author-avatar' expr:alt='data:post.author.name' expr:src='resizeImage(data:post.author.authorPhoto.image, 100)'/><span class='author-name'><data:post.author.name/></span></div>
+  </b:if>
+</b:includable>
+            <b:includable id='addComments'>
+              <a expr:href='data:post.commentsUrl' expr:onclick='data:post.commentsUrlOnclick'>
+                <b:message name='messages.postAComment'/>
+              </a>
+            </b:includable>
+            <b:includable id='backLinks' var='post'>
+              <b:comment>Disabled</b:comment>
+            </b:includable>
+            
+            <b:includable id='bylineByName' var='byline'>
+  <b:switch var='data:byline.name'>
+  
+  <b:case value='comments'/>
+    <b:include cond='data:post.allowComments' name='postCommentsLink'/>
+  <b:case value='location'/>
+    <b:include cond='data:post.location' name='postLocation'/>
+  <b:case value='timestamp'/>
+    <b:include cond='not data:view.isPage' name='postTimestamp'/>
+  <b:case value='author'/>
+    <b:include name='postAuthor'/>
+  <b:case value='labels'/>
+    <b:include cond='data:post.labels' name='postLabels'/>
+  
+  <b:case value='reactions'/>
+    <b:include cond='data:post.reactionsUrl' name='postReactions'/>
+  </b:switch>
+</b:includable>
+            <b:includable id='bylineRegion' var='regionItems'>
+  <b:loop values='data:regionItems' var='byline'>
+    <b:include data='byline' name='bylineByName'/>
+  </b:loop>
+</b:includable>
+            <b:includable id='commentAuthorAvatar'>
+              <div class='avatar-image-container'>
+                <img class='author-avatar' expr:src='data:comment.authorAvatarSrc' height='45' width='45'/>
+              </div>
+            </b:includable>
+            <b:includable id='commentDeleteIcon' var='comment'>
+              <span expr:class='&quot;item-control &quot; + data:comment.adminClass'>
+                <b:if cond='data:showCmtPopup'>
+                  <div class='goog-toggle-button'>
+                    <div class='goog-inline-block comment-action-icon'/>
+                  </div>
+                  <b:else/>
+                  <a class='comment-delete' expr:href='data:comment.deleteUrl' expr:title='data:messages.deleteComment'>
+                    <img src='https://resources.blogblog.com/img/icon_delete13.gif'/>
+                  </a>
+                </b:if>
+              </span>
+            </b:includable>
+            <b:includable id='commentForm' var='post'>
+              <div class='comment-form'>
+                <a name='comment-form'/>
+                <b:if cond='data:this.messages.blogComment != &quot;&quot;'>
+                  <p><data:this.messages.blogComment/></p>
+                </b:if>
+                <b:include data='post' name='commentFormIframeSrc'/>
+                <iframe allowtransparency='allowtransparency' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;90px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+                <data:post.cmtfpIframe/>
+                <script type='text/javascript'>
+                  BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>&#39;);
+                </script>
+              </div>
+            </b:includable>
+            <b:includable id='commentFormIframeSrc' var='post'>
+             
+              <a expr:href='data:post.commentFormIframeSrc + &quot;&amp;skin=contempo&quot;' id='comment-editor-src'/>
+            </b:includable>
+            <b:includable id='commentItem' var='comment'>
+              <div class='comment' expr:id='&quot;c&quot; + data:comment.id'>
+                <b:include cond='data:blog.enabledCommentProfileImages' name='commentAuthorAvatar'/>
+
+                <div class='comment-block'>
+                  <div class='comment-author'>
+                    <b:if cond='data:comment.authorUrl'>
+                      <b:message name='messages.authorSaidWithLink'>
+                        <b:param expr:value='data:comment.author' name='authorName'/>
+                        <b:param expr:value='data:comment.authorUrl' name='authorUrl'/>
+                      </b:message>
+                      <b:else/>
+                      <b:message name='messages.authorSaid'>
+                        <b:param expr:value='data:comment.author' name='authorName'/>
+                      </b:message>
+                    </b:if>
+                  </div>
+                  <div expr:class='&quot;comment-body&quot; + (data:comment.isDeleted ? &quot; deleted&quot; : &quot;&quot;)'>
+                    <data:comment.body/>
+                  </div>
+                  <div class='comment-footer'>
+                    <span class='comment-timestamp'>
+                      <a expr:href='data:comment.url' title='comment permalink'>
+                        <data:comment.timestamp/>
+                      </a>
+                      <b:include data='comment' name='commentDeleteIcon'/>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </b:includable>
+            <b:includable id='commentList' var='comments'>
+              <div id='comments-block'>
+                <b:loop values='data:comments' var='comment'>
+                  <b:include data='comment' name='commentItem'/>
+                </b:loop>
+              </div>
+            </b:includable>
+            <b:includable id='commentPicker' var='post'>
+              <b:if cond='data:post.allowComments'>
+                <div class='title-wrap comments-title'>
+                  <h3><data:messages.postAComment/></h3>
+                </div>
+              </b:if>
+              <b:if cond='data:post.commentSource == 1'>
+                <b:include data='post' name='iframeComments'/>
+                <b:elseif cond='data:post.showThreadedComments'/>
+                <b:include data='post' name='threadedComments'/>
+                <b:else/>
+                <b:include data='post' name='comments'/>
+              </b:if>
+            </b:includable>
+            <b:includable id='comments' var='post'>
+              <section expr:class='&quot;comments&quot; + (data:post.embedCommentForm ? &quot; embed&quot; : &quot;&quot;)' expr:data-num-comments='data:post.numberOfComments' id='comments'>
+                <a name='comments'/>
+                <b:if cond='data:post.allowComments'>
+
+                  <b:include name='commentsTitle'/>
+
+                  <div expr:id='data:widget.instanceId + &quot;_comments-block-wrapper&quot;'>
+                    <b:include cond='data:post.comments' data='post.comments' name='commentList'/>
+                  </div>
+
+                  <b:if cond='data:post.commentPagingRequired'>
+                    <div class='paging-control-container'>
+                      <b:if cond='data:post.hasOlderLinks'>
+                        <a expr:class='data:post.oldLinkClass' expr:href='data:post.oldestLinkUrl'>
+                          <data:messages.oldest/>
+                        </a>
+                        <a expr:class='data:post.oldLinkClass' expr:href='data:post.olderLinkUrl'>
+                          <data:messages.older/>
+                        </a>
+                      </b:if>
+
+                      <span class='comment-range-text'>
+                        <data:post.commentRangeText/>
+                      </span>
+
+                      <b:if cond='data:post.hasNewerLinks'>
+                        <a expr:class='data:post.newLinkClass' expr:href='data:post.newerLinkUrl'>
+                          <data:messages.newer/>
+                        </a>
+                        <a expr:class='data:post.newLinkClass' expr:href='data:post.newestLinkUrl'>
+                          <data:messages.newest/>
+                        </a>
+                      </b:if>
+                    </div>
+                  </b:if>
+                  <div class='footer'>
+                    <b:if cond='data:post.embedCommentForm'>
+                      <b:if cond='data:post.allowNewComments'>
+                        <b:include data='post' name='commentForm'/>
+                        <b:else/>
+                        <data:post.noNewCommentsText/>
+                      </b:if>
+                      <b:else/>
+                      <b:if cond='data:post.allowComments'>
+                        <b:include data='post' name='addComments'/>
+                      </b:if>
+                    </b:if>
+                  </div>
+                </b:if>
+                <b:if cond='data:showCmtPopup'>
+                  <div id='comment-popup'>
+                    <iframe allowtransparency='allowtransparency' frameborder='0' id='comment-actions' name='comment-actions' scrolling='no'>
+                    </iframe>
+                  </div>
+                </b:if>
+              </section>
+            </b:includable>
+            <b:includable id='commentsLink'>
+  <a class='comment-link' expr:href='data:post.commentsUrl' expr:onclick='data:post.commentsUrlOnclick'>
+    <b:if cond='data:post.numberOfComments &gt; 0'>
+      <b:message name='messages.numberOfComments'>
+        <b:param expr:value='data:post.numberOfComments' name='numComments'/>
+      </b:message>
+    <b:else/>
+      <data:messages.postAComment/>
+    </b:if>
+  </a>
+</b:includable>
+            <b:includable id='commentsLinkIframe'>
+  <span class='cmt_count_iframe_holder' expr:data-count='data:post.numberOfComments' expr:data-onclick='data:post.commentsUrlOnclick' expr:data-post-url='data:post.url' expr:data-url='data:post.url.canonical.http'>
+  </span>
+</b:includable>
+            <b:includable id='commentsTitle'>
+              <!-- Post Commments Title -->
+              <h3 class='title'><data:post.numberOfComments/> <data:messages.comments/></h3>
+            </b:includable>
+            
+            
+            
+            <b:includable id='feedLinks'>
+  <b:if cond='data:feedLinks'>
+    <div class='blog-feeds'><b:loop values='data:feedLinks' var='feed'><a expr:href='data:feed.url'><data:feed.name/></a></b:loop></div>
+  </b:if>
+</b:includable>
+            <b:includable id='feedLinksBody' var='links'>
+              <b:comment>Disabled</b:comment> 
+            </b:includable>
+            <b:includable id='footerBylines' var='post'><b:include data='post' name='postLabels'/></b:includable>
+            
+            <b:includable id='headerByline' var='post'>
+              <!-- Post Header Meta -->
+                <div class='post-meta'>
+                  <b:include data='post' name='postAuthor'/>
+                  <b:include data='post' name='postTimestamp'/>
+                </div>
+            </b:includable>
+            <b:includable id='homePageLink'>
+              <b:comment>Disabled</b:comment> 
+            </b:includable>
+            <b:includable id='homePostsHeadline'>
+            <b:comment>Disabled</b:comment> 
+            </b:includable>
+            <b:includable id='iframeComments' var='post'>
+              <b:if cond='data:post.allowIframeComments'>
+                <script expr:src='data:post.iframeCommentSrc' type='text/javascript'/>
+                <div class='cmt_iframe_holder' expr:data-href='data:post.url.canonical' expr:data-viewtype='data:post.viewType'/>
+                <b:if cond='!data:post.embedCommentForm'>
+                  <b:include data='post' name='commentsLink'/>
+                </b:if>
+              </b:if>
+            </b:includable>
+            <b:includable id='indexBlogPager'>
+  <div class='blog-pager container' id='blog-pager'>
+    <b:include name='previousPageLink'/>
+    <b:include name='nextPageLink'/>
+  </div>
+</b:includable>
+            <b:includable id='indexPost' var='post'>
+  <b:if cond='data:view.isHomepage'>
+    <b:if cond='data:post.labels any (label =&gt; label.name == &quot;Diary&quot; or label.name == &quot;My dairy&quot; or label.name == &quot;My Dairy&quot; or label.name == &quot;THINKING ROOM&quot; or label.name == &quot;Thinking Room&quot;)'>
+      <b:comment>Personal Diary and Thinking Room posts are kept off the public homepage; their post and label routes remain available.</b:comment>
+    <b:else/>
+      <b:include data='post' name='trttPublicIndexPost'/>
+    </b:if>
+  <b:else/>
+    <b:include data='post' name='trttPublicIndexPost'/>
+  </b:if>
+</b:includable>
+<b:includable id='trttPublicIndexPost' var='post'>
+<div class='index-post-inside-wrap'>
+              <!-- Index Post Content -->
+              <b:include data='post' name='postFeaturedImage'/>
+              <div class='post-info'>
+                <b:include data='post' name='postHeader'/>
+             
+              <div class='index-post-footer'>
+                <b:include data='post' name='headerByline'/>
+                 <b:include data='post' name='postSummary'/>
+              </div>
+                 </div>
+              </div>
+            
+</b:includable>
+            
+            <b:includable id='itemPost' var='post'>
+              <!-- Item Post Content -->
+              <div class='post-item-inner'>
+                <b:include data='post' name='postMeta'/>
+                <b:include data='post' name='postHeader'/>
+                <b:include data='post' name='postBody'/>
+                <b:include cond='data:view.isPost' data='post' name='footerBylines'/>
+              </div>
+              <b:include cond='data:view.isPost' data='post' name='postFooter'/>
+            </b:includable>
+            
+            <b:includable id='manageComments'>
+  <a expr:href='data:post.manageCommentsUrl' expr:onclick='data:post.manageCommentsUrlOnclick'>
+    <b:message name='messages.manageComments'/>
+  </a>
+</b:includable>
+            <b:includable id='messagesJs'>
+              <script type='text/javascript'>
+                var messages = { 
+                  showMore: &quot;<data:messages.showMore/>&quot;
+                }
+              </script>
+            </b:includable>
+            <b:includable id='nextPageLink'>
+  <b:if cond='data:olderPageUrl'><a class='blog-pager-older-link' expr:href='data:olderPageUrl' expr:title='data:messages.olderPosts'><data:messages.olderPosts/></a></b:if>
+</b:includable>
+            
+            
+            <b:includable id='post' var='post'>
+              <!-- Post Index -->
+              <b:if cond='data:view.isMultipleItems'>
+                <b:include data='post' name='indexPost'/>
+              </b:if>
+              <!-- Post Item -->
+              <b:if cond='data:view.isSingleItem'>
+                <b:include data='post' name='itemPost'/>
+              </b:if>
+            </b:includable>
+            <b:includable id='postAuthor' var='post'>
+              <!-- Post Author -->
+              <b:if cond='data:allBylineItems.author'>
+                <span class='post-author'><a expr:href='data:post.author.profileUrl' expr:title='data:post.author.name' target='_blank' rel='noopener noreferrer'><data:post.author.name/></a></span>
+              </b:if>
+            </b:includable>
+            <b:includable id='postBody' var='post'> 
+              <!-- Ads before post content. -->
+      <b:if cond='data:view.isPost'><b:tag cond='data:widgets any w =&gt; w.sectionId == &quot;ty-post-before-ad&quot;' id='prev-ad' name='div'/></b:if>
+              <!-- Post Body Entry Content-->
+              <div class='post-body post-content' id='post-body'>
+                <data:post.body/>
+              </div>
+               <!-- Ads after post content. -->
+      <b:if cond='data:view.isPost'><b:tag cond='data:widgets any w =&gt; w.sectionId == &quot;ty-post-after-ad&quot;' id='nxt-ad' name='div'/></b:if>
+            </b:includable>
+            <b:includable id='postBodySnippet' var='post'>
+              <b:include data='post' name='postBody'/>
+            </b:includable>
+            <b:includable id='postBreadcrumbs' var='post'>
+              <!-- Post Breadcrumbs -->
+              <nav id='breadcrumb'><a expr:href='data:blog.homepageUrl'><data:messages.home/></a><b:if cond='data:post.labels'><em class='delimiter'/><a class='b-label' expr:href='data:post.labels.first.url'><data:post.labels.first.name/></a></b:if><em class='delimiter'/><span class='current'><data:post.title/></span></nav>
+              <script type='application/ld+json'>
+              {
+                &quot;@context&quot;: &quot;http://schema.org&quot;,
+                &quot;@type&quot;: &quot;BreadcrumbList&quot;,
+                &quot;@id&quot;: &quot;#Breadcrumb&quot;,
+                &quot;itemListElement&quot;: [{
+                  &quot;@type&quot;: &quot;ListItem&quot;,
+                  &quot;position&quot;: 1,
+                  &quot;item&quot;: {
+                    &quot;name&quot;: &quot;<data:messages.home/>&quot;,
+                    &quot;@id&quot;: &quot;<data:blog.homepageUrl.jsonEscaped/>&quot;
+                  }
+                },{
+                  &quot;@type&quot;: &quot;ListItem&quot;,
+                  &quot;position&quot;: 2,
+                  &quot;item&quot;: {
+                    &quot;name&quot;: &quot;<b:if cond='data:post.labels'><data:post.labels.first.name/></b:if>&quot;,
+                    &quot;@id&quot;: &quot;<data:post.labels.first.url.jsonEscaped/>&quot;
+                  }
+                },{
+                  &quot;@type&quot;: &quot;ListItem&quot;,
+                  &quot;position&quot;: 3,
+                  &quot;item&quot;: {
+                    &quot;name&quot;: &quot;<data:post.title/>&quot;,
+                    &quot;@id&quot;: &quot;<data:post.url.jsonEscaped/>&quot;
+                  }
+                }]
+              }
+            </script>
+            </b:includable>
+            <b:includable id='postCategory' var='post'>
+              <!-- Post Label/Category -->
+              <b:if cond='data:post.labels'>
+                <a class='post-tag' expr:href='data:post.labels.first.url'>
+                  <data:post.labels.first.name/>
+                </a>
+              </b:if>
+            </b:includable>
+            <b:includable id='postCommentsAndAd' var='post'>
+  <div class='blog-post hentry'><b:include data='post' name='post'/></div>
+  <b:if cond='data:view.isSingleItem and data:post.allowComments'>
+    <div class='blog-post-comments'><b:include data='post' name='commentPicker'/></div>
+  </b:if>
+</b:includable>
+            <b:includable id='postCommentsLink'>
+              <b:if cond='data:view.isMultipleItems'>
+                <span class='byline post-comment-link container'>
+                  <b:include cond='data:post.commentSource != 1' name='commentsLink'/>
+                  <b:include cond='data:post.commentSource == 1' name='commentsLinkIframe'/>
+                </span>
+              </b:if>
+            </b:includable>
+            <b:includable id='postFeaturedImage' var='post'>
+  <b:if cond='data:post.featuredImage'>
+    <div class='post-image-wrap'><a class='post-image-link' expr:href='data:post.url'><img class='post-thumb' expr:alt='data:post.title' expr:src='resizeImage(data:post.featuredImage, 720, "16:9")'/></a></div>
+  </b:if>
+</b:includable>
+            <b:includable id='postFooter' var='post'>
+              <!-- Post Footer Itens -->
+              <div class='post-footer'>
+                <!-- Navigation, About Author an Related Posts -->
+                <b:include data='post' name='postNavigation'/>
+                <b:include data='post' name='aboutPostAuthor'/>
+                <b:include data='post' name='postRelated'/>
+              </div>
+            </b:includable>
+            <b:includable id='postFooterAuthorProfile' var='post'>
+              <b:comment>Disabled</b:comment>   
+            </b:includable>
+            <b:includable id='postHeader' var='post'>
+              <b:include cond='data:view.isPost' data='post' name='postBreadcrumbs'/>
+              <b:include data='post' name='postTitle'/>
+              <b:include cond='data:view.isPost' data='post' name='headerByline'/>
+            </b:includable>
+            <b:includable id='postJumpLink' var='post'>
+              <b:if cond='data:blog.jumpLinkMessage != &quot;hide&quot;'>
+                <a class='read-more' expr:href='data:post.url'><data:blog.jumpLinkMessage/></a>
+              </b:if>
+            </b:includable>
+            <b:includable id='postLabels' var='post'>
+              <b:if cond='data:allBylineItems.labels'>
+                <b:if cond='data:post.labels'>
+                  <div class='post-labels'>
+                    <div class='label-head Label'>
+                      <b:loop values='data:post.labels' var='label'>
+                        <b:if cond='data:label.name != &quot;TRTT News24BD&quot;'>
+                          <a class='label-link' expr:href='data:label.url' rel='tag'><data:label.name/></a>
+                        </b:if>
+                      </b:loop>
+                    </div>
+                  </div>
+                </b:if>
+              </b:if>
+            </b:includable>
+            <b:includable id='postLocation'>
+  <span class='byline post-location'>
+    <data:byline.label/>
+    <a expr:href='data:post.location.mapsUrl' target='_blank' rel='noopener noreferrer'><data:post.location.name/></a>
+  </span>
+</b:includable>
+            <b:includable id='postMeta' var='post'>
+              <b:include data='post' name='postMetadataJSON'/>
+            </b:includable>
+            <b:includable id='postMetadataJSONImage' var='post'>
+  <b:if cond='data:post.featuredImage.isResizable'>
+    &quot;image&quot;: { &quot;@type&quot;: &quot;ImageObject&quot;, &quot;url&quot;: &quot;<b:eval expr='resizeImage(data:post.featuredImage, 1200, "1200:630")'/>&quot;, &quot;height&quot;: 630, &quot;width&quot;: 1200 },
+  </b:if>
+</b:includable>
+            <b:includable id='postMetadataJSONPublisher'>
+  &quot;publisher&quot;: { &quot;@type&quot;: &quot;Organization&quot;, &quot;name&quot;: &quot;TRTT Voyage&quot; },
+</b:includable>
+            <b:includable id='postNavigation' var='post'>
+              <!-- Post Navigation Item -->
+              <ul class='post-nav'>
+                <li class='post-next'> 
+                  <b:if cond='data:newerPageUrl'> 
+                    <a class='next-post-link' expr:href='data:newerPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-newer-link&quot;' rel='next'>
+                      <div class='post-nav-inner'><span><data:messages.newer/></span><p/></div>
+                    </a> 
+                    <b:else/> 
+                    <a rel='next'><div class='post-nav-inner post-nav-active'><span><data:messages.newer/></span><p><data:post.title/></p></div></a> 
+                  </b:if> 
+                </li>
+                <li class='post-prev'> 
+                  <b:if cond='data:olderPageUrl'> 
+                    <a class='prev-post-link' expr:href='data:olderPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-older-link&quot;' rel='previous'>
+                      <div class='post-nav-inner'><span><data:messages.older/></span><p/></div>
+                    </a> 
+                    <b:else/>
+                    <a rel='previous'><div class='post-nav-inner post-nav-active'><span><data:messages.older/></span><p><data:post.title/></p></div></a> 
+                  </b:if> 
+                </li>
+              </ul>
+            </b:includable>
+            <b:includable id='postPagination'>
+              <b:comment>Disabled</b:comment>
+            </b:includable>
+            <b:includable id='postReactions' var='post'>
+              <!-- Post Reactions -->
+              <b:if cond='data:allBylineItems.reactions'>
+                <div class='post-reactions'>
+                  <span><data:allBylineItems.reactions.label/></span>
+                  <div class='reactions-inner'>
+                    <iframe allowtransparency='true' class='reactions-iframe' expr:src='data:posts[0].reactionsUrl' frameborder='0' name='reactions' scrolling='no'/>
+                  </div>                  
+                </div>
+              </b:if>            
+            </b:includable>
+            <b:includable id='postRelated' var='post'>
+              <!-- Related Posts -->
+                <div id='related-wrap'>
+                  <div class='title-wrap'>
+                    <h3><data:messages.youMayLikeThesePosts/></h3>
+                  </div>
+                  <div class='related-ready'>
+                    <b:if cond='data:post.labels'>
+                      <div class='related-tag' expr:data-label='data:post.labels.first.name'/>
+                      <b:else/>
+                      <div class='related-tag' data-label='random'/>
+                    </b:if>
+                  </div> 
+                </div>  
+            </b:includable>
+            
+            <b:includable id='postShortMeta'>
+              <b:comment>Disabled</b:comment> 
+            </b:includable>
+            <b:includable id='postSummary' var='post'>
+              <!-- Post Summary -->
+              <p class='post-snippet'><b:eval expr='data:post.snippets.long snippet { length: 160 }'/></p>
+            </b:includable>
+            <b:includable id='postTimestamp' var='post'>
+              <!-- Post Timestamp -->
+              <b:if cond='data:allBylineItems.timestamp'>
+                <span class='post-date published' expr:datetime='data:post.date.iso8601'><data:post.date/></span>
+              </b:if>
+            </b:includable>
+            <b:includable id='postTitle' var='post'>
+              <!-- Post Title Index and Item -->
+              <b:if cond='data:view.isMultipleItems'>
+                <h2 class='post-title'>
+                  <a expr:href='data:post.url'><data:post.title/></a>
+                </h2>
+              </b:if>
+              <b:if cond='data:view.isSingleItem'>
+                <h1 class='post-title'>
+                  <data:post.title/>
+                </h1>
+              </b:if>
+            </b:includable>
+            <b:includable id='previousPageLink'>
+  <b:if cond='data:newerPageUrl'><a class='blog-pager-newer-link' expr:href='data:newerPageUrl' expr:title='data:messages.newerPosts'><data:messages.newerPosts/></a></b:if>
+</b:includable>
+            <b:includable id='searchMessage'>
+              <!-- Search Message -->
+              <b:if cond='data:view.search.query'>
+                <div class='queryMessage'>
+                  <b:if cond='data:posts.empty'>
+                    <span class='query-info query-error'/><data:view.search.resultsMessageHtml/><a class='show-more' expr:href='data:blog.homepageUrl'><data:messages.showAll/></a>
+                    <b:else/>
+                    <span class='query-info query-success'><data:view.search.resultsMessageHtml/></span><a class='show-more' expr:href='data:blog.homepageUrl'><data:messages.showAll/></a>
+                  </b:if>
+                </div>
+              </b:if>
+              <b:if cond='data:view.search.label'>
+                <div class='queryMessage'>
+                  <b:if cond='data:posts.empty'>
+                    <span class='query-info query-error'><data:view.search.resultsMessageHtml/></span><a class='show-more' expr:href='data:blog.homepageUrl'><data:messages.showAll/></a>
+                    <b:else/>
+                    <span class='query-info query-success'><data:view.search.resultsMessageHtml/></span><a class='show-more' expr:href='data:blog.homepageUrl'><data:messages.showAll/></a>
+                  </b:if>
+                </div>
+              </b:if>
+              <b:if cond='data:view.isArchive'>
+                <div class='queryMessage'>
+                  <b:if cond='data:posts.empty'>
+                    <span class='query-info query-error'><data:view.archive.rangeMessage/></span><a class='show-more' expr:href='data:blog.homepageUrl'><data:messages.showAll/></a>
+                    <b:else/>
+                    <span class='query-info query-success'><data:view.archive.rangeMessage/></span><a class='show-more' expr:href='data:blog.homepageUrl'><data:messages.showAll/></a>
+                  </b:if>
+                </div>
+              </b:if>
+              <b:if cond='data:view.isError'>
+                <div class='errorWrap'>
+                  <h3>404</h3>
+                  <h4><data:messages.theresNothingHere/></h4>
+                  <p><data:navMessage/></p>
+                  <a class='homepage' expr:href='data:blog.homepageUrl'><i class='fa fa-home'/> <data:messages.home/></a>
+                </div>
+              </b:if>
+              <b:if cond='data:view.isMultipleItems and data:posts.empty'><div class='queryEmpty'><data:messages.noResultsFound/></div></b:if>
+            </b:includable>
+            
+            
+            
+            
+            
+            <b:includable id='threadedCommentForm' var='post'>
+              <div class='comment-form'>
+                <a name='comment-form'/>
+                <b:if cond='data:this.messages.blogComment != &quot;&quot;'>
+                  <p><data:this.messages.blogComment/></p>
+                </b:if>
+                <b:include data='post' name='commentFormIframeSrc'/>
+                <iframe allowtransparency='allowtransparency' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;90px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+                <data:post.cmtfpIframe/>
+                <script type='text/javascript'>
+                  BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>&#39;);
+                </script>
+              </div>
+            </b:includable>
+            <b:includable id='threadedCommentJs' var='post'>
+              <script async='async' expr:src='data:post.commentSrc' type='text/javascript'/>
+              <b:template-script inline='true' name='threaded_comments'/>
+              <script type='text/javascript'>
+                blogger.widgets.blog.initThreadedComments(
+                  <data:post.commentJso/>,
+                  <data:post.commentMsgs/>,
+                  <data:post.commentConfig/>);
+              </script>
+            </b:includable>
+            <b:includable id='threadedComments' var='post'>
+              <section class='comments threaded' expr:data-embed='data:post.embedCommentForm' expr:data-num-comments='data:post.numberOfComments' id='comments'>
+                <a name='comments'/>
+
+                <b:include name='commentsTitle'/>
+
+                <div class='comments-content'>
+                  <b:if cond='data:post.embedCommentForm'>
+                    <b:include data='post' name='threadedCommentJs'/>
+                  </b:if>
+                  <div id='comment-holder'>
+                    <data:post.commentHtml/>
+                  </div>
+                </div>
+
+                <p class='comment-footer'>
+                  <b:if cond='data:post.allowNewComments'>
+                    <b:include data='post' name='threadedCommentForm'/>
+                    <b:else/>
+                    <data:post.noNewCommentsText/>
+                  </b:if>
+                </p>
+
+                <b:if cond='data:showCmtPopup'>
+                  <div id='comment-popup'>
+                    <iframe allowtransparency='allowtransparency' frameborder='0' id='comment-actions' name='comment-actions' scrolling='no'>
+                    </iframe>
+                  </div>
+                </b:if>
+              </section>
+            </b:includable>
+            <b:includable id='threadedCommentsDisqus' var='post'>
+  <b:comment>Disqus is intentionally not used; Blogger-native comments are rendered by commentPicker.</b:comment>
+</b:includable>
+            <b:includable id='tooltipCss'>
+  <!-- LINT.IfChange -->
+  <style>
+    .post-body a.b-tooltip-container {
+      position: relative;
+      display: inline-block;
+    }
+
+    .post-body a.b-tooltip-container .b-tooltip {
+      display: block !important;
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translate(-20%, 1px);
+      visibility: hidden;
+      opacity: 0;
+      z-index: 1;
+      transition: opacity 0.2s ease-in-out;
+    }
+
+    .post-body a.b-tooltip-container .b-tooltip iframe {
+      width: 200px;
+      height: 198px;
+      max-width: none;
+      border: none;
+      border-radius: 20px;
+      box-shadow: 1px 1px 3px 1px rgba(0, 0, 0, 0.2);
+    }
+
+    @media (hover: hover) {
+      .post-body a.b-tooltip-container:hover .b-tooltip {
+        visibility: visible;
+        opacity: 1;
+      }
+    }
+  </style>
+  <!-- LINT.ThenChange(//depot/google3/java/com/google/blogger/b2/layouts/widgets/v2-style.css) -->
+</b:includable>
+          
+<b:includable id='status-message'><b:include name='searchMessage'/></b:includable>
+<b:includable id='postsLoop'><b:loop values='data:posts' var='post'><b:include data='post' name='postCommentsAndAd'/></b:loop></b:includable>
+<b:includable id='pagination'><b:include name='nextprev'/></b:includable>
+<b:includable id='nextprev'><b:include name='previousPageLink'/><b:include name='nextPageLink'/></b:includable>
+<b:includable id='postMetadataJSON' var='post'>
+  <script type='application/ld+json'>
+  {
+    &quot;@context&quot;: &quot;https://schema.org&quot;,
+    &quot;@type&quot;: &quot;BlogPosting&quot;,
+    &quot;headline&quot;: &quot;<data:post.title/>&quot;,
+    &quot;url&quot;: &quot;<data:post.url/>&quot;,
+    &quot;datePublished&quot;: &quot;<data:post.timestampISO8601/>&quot;,
+    &quot;dateModified&quot;: &quot;<data:post.lastUpdatedISO8601/>&quot;,
+    &quot;author&quot;: { &quot;@type&quot;: &quot;Person&quot;, &quot;name&quot;: &quot;<data:post.author.name/>&quot; },
+    <b:include data='post' name='postMetadataJSONImage'/>
+    <b:include name='postMetadataJSONPublisher'/>
+    &quot;mainEntityOfPage&quot;: { &quot;@type&quot;: &quot;WebPage&quot;, &quot;@id&quot;: &quot;<data:post.url/>&quot; }
+  }
+  </script>
+</b:includable>
+
+</b:widget>
+        </b:section>
+      </main>
+      <aside id='sidebar-wrapper'>
+        <b:section id='sidebar' class='sidebar' maxwidgets='20' showaddelement='yes'>
+          <b:widget id='PopularPosts1' type='PopularPosts' title='Popular Posts' version='2' visible='true'><b:includable id='main'><div class='widget-content'><b:loop values='data:posts' var='post'><p><a expr:href='data:post.href'><data:post.title/></a></p></b:loop></div></b:includable></b:widget>
+          <b:widget id='PopularPosts2' type='PopularPosts' title='Travel Highlights' version='2' visible='true'><b:includable id='main'><div class='widget-content'><b:loop values='data:posts' var='post'><p><a expr:href='data:post.href'><data:post.title/></a></p></b:loop></div></b:includable></b:widget>
+          <b:widget id='PopularPosts3' type='PopularPosts' title='More to Explore' version='2' visible='true'><b:includable id='main'><div class='widget-content'><b:loop values='data:posts' var='post'><p><a expr:href='data:post.href'><data:post.title/></a></p></b:loop></div></b:includable></b:widget>
+          <b:widget id='Label1' type='Label' title='Topics' version='2' visible='true'><b:includable id='main'><div class='widget-content'><b:loop values='data:labels' var='label'><a expr:href='data:label.url'><data:label.name/></a></b:loop></div></b:includable></b:widget>
+          <b:widget id='Label3' type='Label' title='Categories' version='2' visible='true'><b:includable id='main'><div class='widget-content'><b:loop values='data:labels' var='label'><a expr:href='data:label.url'><data:label.name/></a></b:loop></div></b:includable></b:widget>
+          <b:widget id='PageList1' type='PageList' title='Pages' version='2' visible='true'><b:includable id='main'><div class='widget-content'><b:loop values='data:links' var='link'><p><a expr:href='data:link.href'><data:link.title/></a></p></b:loop></div></b:includable></b:widget>
+          <b:widget id='Profile1' type='Profile' title='About the Publisher' version='2' visible='false'><b:includable id='main'><div class='widget-content'><data:aboutme/></div></b:includable></b:widget>
+          <b:widget id='ContactForm1' type='ContactForm' title='Contact TRTT Voyage' version='2' visible='true'><b:includable id='main'><div class='widget-content'><b:include name='widget-title'/><data:contactForm/></div></b:includable></b:widget>
+          <b:widget id='ReportAbuse1' type='ReportAbuse' title='Report Abuse' version='2' visible='true'><b:includable id='main'><div class='widget-content'><a expr:href='data:reportAbuseUrl'>Report abuse</a></div></b:includable></b:widget>
+          <b:widget id='LinkList70' type='LinkList' title='Brand Utilities' version='2' visible='false'><b:includable id='main'><div class='widget-content'><b:loop values='data:links' var='link'><a expr:href='data:link.target'><data:link.name/></a></b:loop></div></b:includable></b:widget>
+          <b:widget id='LinkList71' type='LinkList' title='Display Settings' version='2' visible='false'><b:includable id='main'><div class='widget-content'/></b:includable></b:widget>
+          <b:widget id='LinkList75' type='LinkList' title='Public Brand Channels' version='2' visible='true'><b:widget-settings>
+            <b:widget-setting name='text-0'>WhatsApp Channel</b:widget-setting><b:widget-setting name='link-0'>https://whatsapp.com/channel/0029Vb8co9VDeONEz0B5e51M</b:widget-setting>
+            <b:widget-setting name='text-1'>Telegram Channel</b:widget-setting><b:widget-setting name='link-1'>https://t.me/trttnews24bd</b:widget-setting>
+            <b:widget-setting name='text-2'>Buy Me a Coffee</b:widget-setting><b:widget-setting name='link-2'>https://buymeacoffee.com/engrtaher20</b:widget-setting>
+          </b:widget-settings><b:includable id='main'><div class='widget-content'><b:loop values='data:links' var='link'><p><a expr:href='data:link.target' rel='noopener noreferrer'><data:link.name/></a></p></b:loop></div></b:includable></b:widget>
+          <b:widget id='HTML1' type='HTML' title='TRTT Voyage Introduction' version='2' visible='true'><b:widget-settings><b:widget-setting name='content'><![CDATA[<p>TRTT Voyage — From Vision to Global Brand! Explore Beyond. Discover Everything.</p>]]></b:widget-setting></b:widget-settings><b:includable id='main'><div class='widget-content'><data:content/></div></b:includable></b:widget>
+          <b:widget id='HTML6' type='HTML' title='Optional Publisher Notice' version='2' visible='false'><b:includable id='main'><div class='widget-content'/></b:includable></b:widget>
+          <b:widget id='Image150' type='Image' title='TRTT Voyage Brand' version='2' visible='false'><b:includable id='main'><div class='widget-content'><data:title/></div></b:includable></b:widget>
+          <b:widget id='LinkList78' type='LinkList' title='Footer Brand Links' version='2' visible='false'><b:includable id='main'><div class='widget-content'/></b:includable></b:widget>
+          <b:widget id='LinkList76' type='LinkList' title='Footer Navigation' version='2' visible='false'><b:includable id='main'><div class='widget-content'/></b:includable></b:widget>
+        </b:section>
+      </aside>
+    </div>
+  </div>
+  <footer id='footer-wrapper'><div id='trtt-shell'>
+    <div id='trtt-footer-motto'>TRTT Voyage — From Vision to Global Brand! Explore Beyond. Discover Everything. ONE TEAM. ONE VISION. ONE JOURNEY.</div>
+    <nav class='trtt-footer-page-links' aria-label='TRTT Voyage information pages'>
+      <a href='/p/about-us.html'>About</a><a href='/p/privacy-policy.html'>Privacy</a><a href='/p/disclaimer.html'>Disclaimer</a><a href='/p/affiliate-disclosure.html'>Affiliate Disclosure</a><a href='/p/contact-us.html'>Contact</a>
+    </nav>
+    <nav class='trtt-journal-links' aria-label='Journal and learning spaces'>
+      <a href='/p/diary.html'>Diary</a>
+      <a href='/p/thinking-room.html'>Thinking Room — Open for All</a>
+    </nav>
+    <nav id='trtt-footer-links' aria-label='Official TRTT Voyage public channels'>
+      <a href='https://www.trttvoyage.com/' rel='noopener noreferrer'>Official Website</a>
+      <a href='https://whatsapp.com/channel/0029Vb8co9VDeONEz0B5e51M' rel='noopener noreferrer'>WhatsApp Channel</a>
+      <a href='https://t.me/trttnews24bd' rel='noopener noreferrer'>Telegram Channel</a>
+      <a href='https://buymeacoffee.com/engrtaher20' rel='noopener noreferrer'>Buy Me a Coffee</a>
+    </nav>
+    <div class='trtt-footer-note'>Affiliate links may earn TRTT Voyage a commission at no additional cost to you.</div>
+  </div></footer>
+  <script type='text/javascript'><![CDATA[
+  (function () {
+    var root = document.documentElement, button = document.getElementById('trtt-theme-toggle');
+    var storageKey = 'trtt-voyage-theme-mode';
+    function applyMode(mode) {
+      if (mode === 'dark') root.setAttribute('data-trtt-theme', 'dark');
+      else { root.removeAttribute('data-trtt-theme'); mode = 'light'; }
+      if (button) { button.setAttribute('aria-pressed', mode === 'dark' ? 'true' : 'false'); button.textContent = mode === 'dark' ? 'Use light mode' : 'Use dark mode'; }
+    }
+    var savedMode = null, prefersDark = false;
+    try { savedMode = window.localStorage.getItem(storageKey); } catch (error) {}
+    try { prefersDark = !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches); } catch (error) {}
+    applyMode(savedMode === 'dark' || (savedMode !== 'light' && prefersDark) ? 'dark' : 'light');
+    if (button) button.addEventListener('click', function () {
+      var nextMode = root.getAttribute('data-trtt-theme') === 'dark' ? 'light' : 'dark';
+      applyMode(nextMode); try { window.localStorage.setItem(storageKey, nextMode); } catch (error) {}
+    });
+  })();
+  ]]></script>
+
+  <script type='text/javascript'><![CDATA[
+  (function () {
+    var toggle = document.getElementById('trtt-menu-toggle');
+    var panel = document.getElementById('trtt-navigation-content');
+    if (!toggle || !panel) return;
+    toggle.addEventListener('click', function () {
+      var open = panel.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.textContent = open ? 'Close menu' : 'Open menu';
+    });
+  })();
+  ]]></script>
+
+  <script type='text/javascript'><![CDATA[
+  (function () {
+    var ids = {
+      commit: document.getElementById('trtt-live-commit'),
+      commitLink: document.getElementById('trtt-live-commit-link'),
+      ci: document.getElementById('trtt-live-ci'),
+      ciLink: document.getElementById('trtt-live-ci-link'),
+      prs: document.getElementById('trtt-live-prs'),
+      prsLink: document.getElementById('trtt-live-prs-link'),
+      updated: document.getElementById('trtt-live-updated')
+    };
+    if (!ids.commit || !ids.ci || !ids.prs || !window.fetch) return;
+    var cacheKey = 'trtt-dk-public-github-feed-v1';
+    var maxAge = 10 * 60 * 1000;
+    var fallback = {commit:'Live data unavailable — open GitHub to inspect.',ci:'Live data unavailable — open workflow history.',prs:'Live data unavailable — open the work queue.'};
+    function safeGitHubUrl(url, fallbackUrl) {
+      return typeof url === 'string' && url.indexOf('https://github.com/TRTT-VOYAGE/') === 0 ? url : fallbackUrl;
+    }
+    function render(data, mode) {
+      ids.commit.textContent = data.commit || fallback.commit;
+      ids.ci.textContent = data.ci || fallback.ci;
+      ids.prs.textContent = data.prs || fallback.prs;
+      ids.commitLink.href = safeGitHubUrl(data.commitUrl,'https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/commits/main');
+      ids.ciLink.href = safeGitHubUrl(data.ciUrl,'https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions');
+      ids.prsLink.href = safeGitHubUrl(data.prsUrl,'https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6/pulls');
+      var label = mode === 'cached' ? 'Cached public GitHub snapshot' : mode === 'partial' ? 'Partial public GitHub refresh' : mode === 'stale' ? 'Last saved GitHub snapshot — refresh unavailable' : mode === 'live' ? 'Live public GitHub check' : 'GitHub signals unavailable';
+      ids.updated.textContent = label + ' · ' + new Date(data.checkedAt || Date.now()).toLocaleString() + '. Direct GitHub links remain available.';
+    }
+    function request(path) {
+      return fetch('https://api.github.com' + path,{method:'GET',headers:{'Accept':'application/vnd.github+json'},credentials:'omit'}).then(function(response){
+        if(!response.ok) throw new Error('GitHub API unavailable');
+        return response.json();
+      });
+    }
+    var cached = null;
+    try {
+      cached = JSON.parse(window.localStorage.getItem(cacheKey) || 'null');
+      if(cached && cached.checkedAt && Date.now()-cached.checkedAt<maxAge) {
+        render(cached,'cached');
+        return;
+      }
+    } catch(error) { cached=null; }
+    Promise.allSettled([
+      request('/repos/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/commits?per_page=1'),
+      request('/repos/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs?per_page=1'),
+      request('/repos/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6/pulls?state=open&per_page=100')
+    ]).then(function(results){
+      var data=cached && cached.checkedAt ? Object.assign({},cached) : {};
+      var successes=0;
+      if(results[0].status==='fulfilled' && results[0].value[0]){
+        var item=results[0].value[0];
+        var message=item.commit && item.commit.message ? item.commit.message.split('\n')[0] : 'Latest commit';
+        data.commit=(message.length>78 ? message.slice(0,75)+'…' : message)+' · '+String(item.sha||'').slice(0,7);
+        data.commitUrl=item.html_url;
+        successes++;
+      } else if(!data.commit) data.commit=fallback.commit;
+      if(results[1].status==='fulfilled' && results[1].value.workflow_runs){
+        var run=results[1].value.workflow_runs[0];
+        data.ci=run ? ((run.name||'Workflow')+' · '+(run.conclusion||run.status||'Status unknown')) : 'No public workflow run found yet';
+        data.ciUrl=run && run.html_url;
+        successes++;
+      } else if(!data.ci) data.ci=fallback.ci;
+      if(results[2].status==='fulfilled' && Array.isArray(results[2].value)){
+        data.prs=results[2].value.length===100 ? '100+ open pull requests' : results[2].value.length+' open pull requests';
+        data.prsUrl='https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6/pulls';
+        successes++;
+      } else if(!data.prs) data.prs=fallback.prs;
+      if(successes===0) {
+        if(cached && cached.checkedAt) render(cached,'stale');
+        else render({checkedAt:Date.now()},'unavailable');
+        return;
+      }
+      data.checkedAt=Date.now();
+      render(data,successes===3?'live':'partial');
+      try { window.localStorage.setItem(cacheKey,JSON.stringify(data)); } catch(error) {}
+    });
+  })();
+  ]]></script>
+
+</body>
+</html>
