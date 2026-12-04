@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/ashes-crest.svg" alt="Ashes Fall King Sovereign Banner" width="100%" />
+<img src="assets/ashes-crest.svg" alt="DR-DK Ideas Godown banner (legacy Ashes Fall King artwork)" width="100%" />
 
 <br/>
 
@@ -8,8 +8,8 @@
 [![Fleet](https://shields.io)](https://github.com)
 [![Architecture](https://shields.io)](beacon.html)
 
-### **Your Universe. Your Ideas. Your Legacy.**
-*An independent, zero-dependency Command Center & Sovereign Forge built for the **TRTT VOYAGE** ecosystem.*
+### **DR-DK IDEAS GODOWN 👑💎**
+*Private idea warehouse, reference library and curated project-snapshot archive for the **TRTT VOYAGE** ecosystem.*
 
 **Learn** `➔` **Imagine** `➔` **Build** `➔` **Share**
 
@@ -17,9 +17,19 @@
 
 ---
 
+## 🌌 Purpose and governance boundary
+
+**DR-DK Ideas Godown** is the private warehouse for ideas, research references, reusable patterns and preserved repository snapshots. Its purpose is to help the Owner review, classify and develop concepts before any selected idea is promoted into an independently governed product or project.
+
+This repository is not the DR-DK SOVEREIGN AI OS, not the independent Diamond King Command Center, and not an autonomous deployment or publishing service. It does not grant permission to modify source repositories or production systems.
+
+The warehouse may contain original work, third-party reference material, forks or imported snapshots. A copy in this repository does **not** make upstream work original TRTT work. Preserve each source's licence, copyright notices, attribution and provenance; check compatibility before reuse or commercial distribution.
+
+**Access:** Private repository. Do not publish its contents or expose private links, credentials, personal records or confidential material in public documentation.
+
 ## 🌌 The Sovereign Universe Map
 
-Just as **Diamond King Master Franchise** unites learning, ideas, SaaS creation, and franchise scaling under one command center, **Ashes Fall King** operates as the dark-forge engine of the fleet—turning raw vision into permanent, self-contained digital infrastructure:
+Ideas and references are reviewed here first. Only owner-selected, licence-compatible and sufficiently validated work should move into a separate implementation repository through an explicit, reviewable process:
 
 ```text
                         [ 💡 IDEA UNIVERSE ]
@@ -36,48 +46,76 @@ Just as **Diamond King Master Franchise** unites learning, ideas, SaaS creation,
 
 ---
 
-## 🪐 The Four Core Universes
+## 🪐 The Four Warehouse Areas
 
-| Universe | Role in the Ship | Active Module |
+| Area | Purpose | Current reference |
 | :--- | :--- | :--- |
-| **👑 Command Center** | Central control room, live UTC telemetry, and real-time ember physics engine. | [`index.html`](index.html) |
-| **💡 Idea & Chronicle Universe** | Structured Markdown decree generator for capturing lore, laws, and system logs. | [`chronicles/`](chronicles/) |
-| **🔐 Sovereign Beacon Universe** | Deterministic signature generator stamping original commits with an **Ashes Seal**. | [`beacon.html`](beacon.html) |
-| **📘 Codex & Learning Universe** | Foundational architectural rules ensuring zero borrowed code and total ownership. | `Sovereign Codex` |
+| **💡 Ideas & Chronicles** | Capture concepts, hypotheses, decisions and dated notes | [`chronicles/`](chronicles/) |
+| **📚 Learning & Codex** | Preserve learning notes, architecture references and reusable patterns | `Sovereign Codex` |
+| **🔐 Provenance & Verification** | Track source repositories, licences, attribution and validation status | Per-module migration/source records where present |
+| **🧰 Preserved Modules** | Keep selected repository snapshots isolated for inspection and lawful reuse | [`modules/`](modules/) |
 
 ---
 
-## ⚡ Quick Create & Ship Workflow
+## ⚡ Idea-to-implementation workflow
 
-1. **Launch the Throne Room (`index.html`)**  
-   Open the interactive dashboard to navigate between **The Throne Room**, **Decree & Commit Forger**, and **Sovereign Codex**.
-2. **Forge a Chronicle**  
-   Use the built-in **Decree Forger** to generate timestamped YAML + Markdown entries and save them inside `chronicles/`.
-3. **Stamp with the Gemini Beacon (`beacon.html`)**  
-   Generate a deterministic `AFK-GEM` signature hash to verify authentic, original authorship across your repository.
-4. **Deploy Anywhere in Seconds**  
-   Enable **GitHub Pages** (`Settings` `➔` `Pages` `➔` `main` branch). Zero build tools, zero `npm install`, zero broken dependencies.
+1. **Capture** — record the idea, problem, intended user and date in the appropriate chronicle.
+2. **Classify** — label it as original concept, external reference, fork, experiment, archive or candidate product.
+3. **Check provenance** — record the source URL, author, licence, copyright notice and required attribution.
+4. **Evaluate** — inspect technical fit, dependencies, security, privacy, maintenance and commercial-use permissions.
+5. **Promote deliberately** — if approved, create or update a separate product repository through a feature branch and pull request.
+6. **Verify and report** — distinguish implemented, tested, deployed and published states. Do not infer one from another.
+
+This README does not claim that GitHub Pages is enabled or that any module is deployed. Check repository settings and deployment records before describing a live service.
 
 ---
 
-## 🏆 Fleet Alignment — TRTT VOYAGE
+## 🏆 TRTT Voyage ecosystem alignment
 
 > *"One Team. One Vision. One Journey."*
 
-* **💎 Diamond King Master Franchise** — Learning Universe, Idea Atlas, SaaS & Franchise Command
-* **🎭 Muse** — Shared Thinking Room & Creative Reflection Diary
-* **🔥 Ashes Fall King** — Sovereign Forge, Zero-Dependency Systems & Original Craftsmanship
+- **DR-DK SOVEREIGN AI OS** — governed orchestration, policies and repository registry.
+- **Diamond King Command Center** — independent owner-control desk and append-only project memory.
+- **Learning Journey** — public learning resources and curated project documentation.
+- **DR-DK Ideas Godown (this repository)** — private ideas, reference material and preserved snapshots.
+- **TRTT product repositories** — separate implementation and release locations, each with its own owner review.
 
 ---
 
 <div align="center">
 
 ### *"Big dreams grow with the right tools — Build your own ship."*
-**Forged by Taher Md. Abu (TRTT VOYAGE) × Gemini Node**
+**Curated for TRTT Voyage by Abu Taher (Diamond Raja), with AI-assisted contributions where identified.**
 
 </div>
 
 
-## 🔥 RISE FROM ASHES STUDIO — Migrated Module
+## 📦 Preserved source snapshots
 
-A preserved content snapshot of [TRTT-VOYAGE-RISE-FROM-ASHES-STUDIO](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-RISE-FROM-ASHES-STUDIO) lives at [`modules/rise-from-ashes-studio/`](modules/rise-from-ashes-studio/). The original source repository remains unchanged. This is a file snapshot, not a transfer of the source commit history. The nested Blogger workflow is archived reference material and is not active in this destination repository; no Blogger secrets or live publishing configuration were transferred.
+Selected source repositories have been preserved under [`modules/`](modules/) as content snapshots. A snapshot is not a GitHub ownership transfer and does not include the source repository commit history unless a module record explicitly says otherwise. Source repositories are not modified by the snapshot process. Treat archived workflows and configuration as reference material only; do not assume they are active. Before adapting or distributing any copied material, review its upstream licence, retain required notices and attribution, and document the changes.
+
+---
+
+## Warehouse intake record
+
+Before preserving a new idea, reference or repository snapshot, record:
+
+| Field | What to capture |
+|---|---|
+| Intake date | When the item entered the warehouse |
+| Item type | Original idea, research note, upstream project, fork, experiment or archive |
+| Source | Canonical URL and original author/maintainer where known |
+| Rights | Licence, copyright notice, attribution and commercial-use constraints |
+| Purpose | Why the item is relevant to the TRTT ecosystem |
+| Review | Security, dependency, privacy and maintenance observations |
+| Status | Captured, under review, approved for adaptation, rejected or archived |
+
+Do not treat an absent licence as permission to reuse. Keep imported snapshots isolated and preserve notices. If provenance or rights are unclear, mark the item **BLOCKED — LICENCE REVIEW** and do not promote it into a product.
+
+## Promotion gate
+
+Promote an item only after the Owner selects it, its source and licence have been reviewed, its intended product has a separate repository and scope, and the implementation plan includes security and validation requirements. Promotion means a separately reviewed copy or implementation—not a silent overwrite, ownership transfer or deletion of the source.
+
+## Private access reminder
+
+This repository is private. Do not paste its contents into public issues, READMEs, websites or third-party services. Public project documentation may describe the warehouse's purpose, but must not expose private inventory, internal notes or private repository URLs.
