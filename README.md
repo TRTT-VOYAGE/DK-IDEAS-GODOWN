@@ -93,3 +93,29 @@ This README does not claim that GitHub Pages is enabled or that any module is de
 ## 📦 Preserved source snapshots
 
 Selected source repositories have been preserved under [`modules/`](modules/) as content snapshots. A snapshot is not a GitHub ownership transfer and does not include the source repository commit history unless a module record explicitly says otherwise. Source repositories are not modified by the snapshot process. Treat archived workflows and configuration as reference material only; do not assume they are active. Before adapting or distributing any copied material, review its upstream licence, retain required notices and attribution, and document the changes.
+
+---
+
+## Warehouse intake record
+
+Before preserving a new idea, reference or repository snapshot, record:
+
+| Field | What to capture |
+|---|---|
+| Intake date | When the item entered the warehouse |
+| Item type | Original idea, research note, upstream project, fork, experiment or archive |
+| Source | Canonical URL and original author/maintainer where known |
+| Rights | Licence, copyright notice, attribution and commercial-use constraints |
+| Purpose | Why the item is relevant to the TRTT ecosystem |
+| Review | Security, dependency, privacy and maintenance observations |
+| Status | Captured, under review, approved for adaptation, rejected or archived |
+
+Do not treat an absent licence as permission to reuse. Keep imported snapshots isolated and preserve notices. If provenance or rights are unclear, mark the item **BLOCKED — LICENCE REVIEW** and do not promote it into a product.
+
+## Promotion gate
+
+Promote an item only after the Owner selects it, its source and licence have been reviewed, its intended product has a separate repository and scope, and the implementation plan includes security and validation requirements. Promotion means a separately reviewed copy or implementation—not a silent overwrite, ownership transfer or deletion of the source.
+
+## Private access reminder
+
+This repository is private. Do not paste its contents into public issues, READMEs, websites or third-party services. Public project documentation may describe the warehouse's purpose, but must not expose private inventory, internal notes or private repository URLs.
