@@ -135,3 +135,8 @@ Imported fork contents must remain byte-for-byte unchanged. If a destination req
 ## Private access reminder
 
 This repository is private. Do not paste its contents into public issues, READMEs, websites or third-party services. Public project documentation may describe the warehouse's purpose, but must not expose private inventory, internal notes or private repository URLs.
+
+
+## DR-DK SOVEREIGN AI OS 👑💎
+
+This repository is part of the governed TRTT Voyage ecosystem. The central governance, architecture, repository registry and cross-repository operating rules are maintained in [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS). This link does not imply shared deployment, credentials, databases or automatic cross-repository execution.
