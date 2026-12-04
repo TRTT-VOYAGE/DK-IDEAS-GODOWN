@@ -1,0 +1,71 @@
+name: TRTT Voyage Blogger Draft Only
+on:
+  push:
+    branches: [main]
+    paths: ["blog/drafts/*.html"]
+  workflow_dispatch:
+    inputs:
+      file_path:
+        description: "Existing HTML file directly under blog/drafts/"
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: trtt-voyage-blogger-draft-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  create-draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check Blogger secret presence without displaying values
+        id: blogger
+        env:
+          BLOGGER_BLOG_ID: ${{ secrets.BLOGGER_BLOG_ID }}
+          BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
+          BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
+          BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+        run: |
+          if [ -n "${BLOGGER_BLOG_ID:-}" ] && [ -n "${BLOGGER_CLIENT_ID:-}" ] && [ -n "${BLOGGER_CLIENT_SECRET:-}" ] && [ -n "${BLOGGER_REFRESH_TOKEN:-}" ]; then
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+            echo "Blogger credentials configured; values not displayed."
+          else
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::Draft creation skipped because one or more Blogger secrets are absent. No post created."
+          fi
+      - name: Install Blogger API client
+        if: steps.blogger.outputs.configured == 'true'
+        run: python -m pip install --disable-pip-version-check google-api-python-client google-auth
+      - name: Create DRAFTs for changed articles (never publish)
+        if: github.event_name == 'push' && steps.blogger.outputs.configured == 'true'
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+          AFTER_SHA: ${{ github.sha }}
+          BLOGGER_BLOG_ID: ${{ secrets.BLOGGER_BLOG_ID }}
+          BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
+          BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
+          BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [[ "$BEFORE_SHA" =~ ^0+$ ]]; then
+            mapfile -t files < <(git ls-files 'blog/drafts/*.html')
+          else
+            mapfile -t files < <(git diff --name-only "$BEFORE_SHA" "$AFTER_SHA" -- 'blog/drafts/*.html')
+          fi
+          for file in "${files[@]}"; do [ -f "$file" ] && python scripts/create_blogger_html_draft.py "$file"; done
+      - name: Create one manually selected Blogger DRAFT
+        if: github.event_name == 'workflow_dispatch' && steps.blogger.outputs.configured == 'true'
+        env:
+          FILE_PATH: ${{ inputs.file_path }}
+          BLOGGER_BLOG_ID: ${{ secrets.BLOGGER_BLOG_ID }}
+          BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
+          BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
+          BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+        run: python scripts/create_blogger_html_draft.py "$FILE_PATH"

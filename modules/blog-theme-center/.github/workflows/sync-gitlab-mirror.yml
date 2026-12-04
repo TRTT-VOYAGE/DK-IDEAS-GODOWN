@@ -1,0 +1,87 @@
+name: Mirror TRTT Blogger source to GitLab
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: trtt-blog-gitlab-mirror
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    if: github.repository == 'TRTT-VOYAGE/TRTTVOYAG-BLOG'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
+      GITLAB_PROJECT: trttnews24bd-group/Cocvghuj-trtt-news-bot
+      MIRROR_BRANCH: feature/trtt-blog-github-gitlab-bridge-20261128
+      MIRROR_PATH: integrations/trttvoyag-blog
+    steps:
+      - name: Checkout GitHub source of truth
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Check GitLab credential availability without exposing it
+        id: token-check
+        shell: bash
+        run: |
+          if [ -n "${GITLAB_TOKEN:-}" ]; then
+            echo "available=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "available=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::GitLab mirror skipped: configure the GITLAB_TOKEN Actions secret with write_repository scope."
+          fi
+
+      - name: Prepare isolated GitLab mirror branch
+        if: steps.token-check.outputs.available == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat > "$RUNNER_TEMP/gitlab-askpass.sh" <<'ASKPASS'
+          #!/bin/sh
+          case "$1" in
+            *Username*) printf '%s\n' 'oauth2' ;;
+            *) printf '%s\n' "$GITLAB_TOKEN" ;;
+          esac
+          ASKPASS
+          chmod 700 "$RUNNER_TEMP/gitlab-askpass.sh"
+          export GIT_ASKPASS="$RUNNER_TEMP/gitlab-askpass.sh"
+          export GIT_TERMINAL_PROMPT=0
+
+          git clone --no-checkout "https://gitlab.com/$GITLAB_PROJECT.git" "$RUNNER_TEMP/gitlab-mirror"
+          if git -C "$RUNNER_TEMP/gitlab-mirror" ls-remote --exit-code origin "refs/heads/$MIRROR_BRANCH" >/dev/null 2>&1; then
+            git -C "$RUNNER_TEMP/gitlab-mirror" fetch origin "$MIRROR_BRANCH"
+            git -C "$RUNNER_TEMP/gitlab-mirror" checkout -B "$MIRROR_BRANCH" FETCH_HEAD
+          else
+            git -C "$RUNNER_TEMP/gitlab-mirror" fetch origin main
+            git -C "$RUNNER_TEMP/gitlab-mirror" checkout -b "$MIRROR_BRANCH" FETCH_HEAD
+          fi
+
+          git -C "$RUNNER_TEMP/gitlab-mirror" config user.name "TRTT Voyage GitHub Mirror"
+          git -C "$RUNNER_TEMP/gitlab-mirror" config user.email "github-mirror@users.noreply.github.com"
+          mkdir -p "$RUNNER_TEMP/gitlab-mirror/$MIRROR_PATH"
+          rsync -a --delete --exclude='.git/' --exclude='.github/' "$GITHUB_WORKSPACE/" "$RUNNER_TEMP/gitlab-mirror/$MIRROR_PATH/"
+
+          cat > "$RUNNER_TEMP/gitlab-mirror/$MIRROR_PATH/MIRROR-MANIFEST.md" <<MANIFEST
+          # TRTT Blogger GitHub → GitLab mirror
+          - Source repository: https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG
+          - Source branch: $GITHUB_REF_NAME
+          - Source commit: $GITHUB_SHA
+          - Target project: https://gitlab.com/$GITLAB_PROJECT
+          - Target branch: $MIRROR_BRANCH
+          - Target path: $MIRROR_PATH
+          - Direction: GitHub → GitLab only
+          MANIFEST
+
+          git -C "$RUNNER_TEMP/gitlab-mirror" add -A "$MIRROR_PATH"
+          if git -C "$RUNNER_TEMP/gitlab-mirror" diff --cached --quiet; then
+            echo "Mirror already matches GitHub source $GITHUB_SHA."
+            exit 0
+          fi
+          git -C "$RUNNER_TEMP/gitlab-mirror" commit -m "mirror: TRTT Blogger GitHub source $GITHUB_SHA"
+          git -C "$RUNNER_TEMP/gitlab-mirror" push origin "$MIRROR_BRANCH"
