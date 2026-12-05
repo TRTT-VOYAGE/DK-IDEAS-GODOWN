@@ -1,12 +1,14 @@
-name: Selected Resource Registry Validation
+name: Selected Resource Registry and Audit Validation
 
 on:
   pull_request:
     paths:
       - "registry/**"
       - "scripts/validate_registry.py"
+      - "scripts/validate_resource_audit.py"
       - ".github/workflows/registry-validation.yml"
       - "REGISTRY-INDEX.md"
+      - "chronicles/**"
   workflow_dispatch:
 
 permissions:
@@ -14,7 +16,7 @@ permissions:
 
 jobs:
   validate:
-    name: Validate registry structure and safety invariants
+    name: Validate registry and Phase 2 audit safety invariants
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -25,3 +27,5 @@ jobs:
           python-version: "3.12"
       - name: Validate selected repositories and technology references
         run: python scripts/validate_registry.py
+      - name: Validate Phase 2 resource audit
+        run: python scripts/validate_resource_audit.py
