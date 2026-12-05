@@ -24,6 +24,13 @@
 
 </div>
 
+
+<div align="center">
+
+<img src="assets/brand/dr-dk-ideas-godown.svg" alt="DR-DK Ideas Godown original research warehouse SVG" width="100%" />
+
+</div>
+
 ---
 
 <div align="center">
