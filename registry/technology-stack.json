@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-05",
+  "purpose": "Technology and platform reference inventory; not evidence of installed or connected services.",
+  "items": [
+    {
+      "name": "StartBootstrap",
+      "role": "Bootstrap starter templates",
+      "reference_url": "https://github.com/StartBootstrap/startbootstrap-clean-blog",
+      "reference_status": "previously identified; revalidation pending",
+      "account_or_runtime_integration": "NOT_TESTED",
+      "adoption_status": "PROPOSED_ONLY"
+    },
+    {
+      "name": "StartBootstrap SB Admin 2",
+      "role": "Admin dashboard template",
+      "reference_url": "https://github.com/StartBootstrap/startbootstrap-sb-admin-2",
+      "reference_status": "previously identified; revalidation pending",
+      "account_or_runtime_integration": "NOT_TESTED",
+      "adoption_status": "PROPOSED_ONLY"
+    },
+    {
+      "name": "Tailwind CSS",
+      "role": "Utility-first CSS framework; not a ready-made blog theme",
+      "reference_url": "https://github.com/tailwindlabs/tailwindcss",
+      "reference_status": "previously identified; revalidation pending",
+      "account_or_runtime_integration": "NOT_TESTED",
+      "adoption_status": "PROPOSED_ONLY"
+    },
+    {
+      "name": "GitHub",
+      "role": "Source control, branches, PRs and Actions",
+      "reference_url": "https://github.com",
+      "reference_status": "platform reference; account integration partially available",
+      "account_or_runtime_integration": "NOT_TESTED",
+      "adoption_status": "PROPOSED_ONLY"
+    },
+    {
+      "name": "Vercel",
+      "role": "Frontend preview and hosting",
+      "reference_url": "https://vercel.com",
+      "reference_status": "account connection not tested",
+      "account_or_runtime_integration": "NOT_TESTED",
+      "adoption_status": "PROPOSED_ONLY"
+    },
+    {
+      "name": "Cloudflare",
+      "role": "DNS, edge, security and Workers",
+      "reference_url": "https://cloudflare.com",
+      "reference_status": "account connection not tested",
+      "account_or_runtime_integration": "NOT_TESTED",
+      "adoption_status": "PROPOSED_ONLY"
+    },
+    {
+      "name": "Netlify",
+      "role": "Static-site hosting option",
+      "reference_url": "https://netlify.com",
+      "reference_status": "user reports account exists; connection not tested",
+      "account_or_runtime_integration": "NOT_TESTED",
+      "adoption_status": "PROPOSED_ONLY"
+    },
+    {
+      "name": "Linux",
+      "role": "Operating-system/runtime foundation",
+      "reference_url": "https://github.com/torvalds/linux",
+      "reference_status": "previously identified; license metadata NOASSERTION; revalidation pending",
+      "account_or_runtime_integration": "NOT_TESTED",
+      "adoption_status": "PROPOSED_ONLY"
+    },
+    {
+      "name": "TensorFlow",
+      "role": "Machine-learning framework",
+      "reference_url": "https://github.com/tensorflow/tensorflow",
+      "reference_status": "previously identified; revalidation pending",
+      "account_or_runtime_integration": "NOT_TESTED",
+      "adoption_status": "PROPOSED_ONLY"
+    },
+    {
+      "name": "freeCodeCamp",
+      "role": "Learning resources",
+      "reference_url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "reference_status": "previously identified; revalidation pending",
+      "account_or_runtime_integration": "NOT_TESTED",
+      "adoption_status": "PROPOSED_ONLY"
+    },
+    {
+      "name": "Bitcoin Core",
+      "role": "Distributed systems and cryptography research only",
+      "reference_url": "https://github.com/bitcoin/bitcoin",
+      "reference_status": "previously identified; revalidation pending",
+      "account_or_runtime_integration": "NOT_TESTED",
+      "adoption_status": "PROPOSED_ONLY"
+    },
+    {
+      "name": "React",
+      "role": "Frontend UI library",
+      "reference_url": "https://react.dev",
+      "reference_status": "GitHub repository reference not verified in this pass",
+      "account_or_runtime_integration": "NOT_TESTED",
+      "adoption_status": "PROPOSED_ONLY"
+    },
+    {
+      "name": "Visual Studio Code",
+      "role": "Development editor",
+      "reference_url": "https://github.com/microsoft/vscode",
+      "reference_status": "previously identified; revalidation pending",
+      "account_or_runtime_integration": "NOT_TESTED",
+      "adoption_status": "PROPOSED_ONLY"
+    },
+    {
+      "name": "Ollama",
+      "role": "Optional local model runtime",
+      "reference_url": "https://github.com/ollama/ollama",
+      "reference_status": "previously identified; revalidation pending",
+      "account_or_runtime_integration": "NOT_TESTED",
+      "adoption_status": "PROPOSED_ONLY"
+    },
+    {
+      "name": "LangChain",
+      "role": "Agent/model orchestration library",
+      "reference_url": "https://github.com/langchain-ai/langchain",
+      "reference_status": "previously identified; revalidation pending",
+      "account_or_runtime_integration": "NOT_TESTED",
+      "adoption_status": "PROPOSED_ONLY"
+    },
+    {
+      "name": "Rust",
+      "role": "Performance-sensitive systems language",
+      "reference_url": "https://github.com/rust-lang/rust",
+      "reference_status": "previously identified; revalidation pending",
+      "account_or_runtime_integration": "NOT_TESTED",
+      "adoption_status": "PROPOSED_ONLY"
+    },
+    {
+      "name": "Python",
+      "role": "Primary AI/backend automation language",
+      "reference_url": "https://github.com/python/cpython",
+      "reference_status": "previously identified; license metadata NOASSERTION; revalidation pending",
+      "account_or_runtime_integration": "NOT_TESTED",
+      "adoption_status": "PROPOSED_ONLY"
+    },
+    {
+      "name": "Node.js",
+      "role": "JavaScript runtime",
+      "reference_url": "https://github.com/nodejs/node",
+      "reference_status": "previously identified; license metadata NOASSERTION; revalidation pending",
+      "account_or_runtime_integration": "NOT_TESTED",
+      "adoption_status": "PROPOSED_ONLY"
+    },
+    {
+      "name": "Redis",
+      "role": "Optional data/cache layer",
+      "reference_url": "https://github.com/redis/redis",
+      "reference_status": "previously identified; license metadata NOASSERTION; revalidation pending",
+      "account_or_runtime_integration": "NOT_TESTED",
+      "adoption_status": "PROPOSED_ONLY"
+    }
+  ]
+}
