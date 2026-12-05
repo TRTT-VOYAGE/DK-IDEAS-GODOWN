@@ -14,7 +14,7 @@ This is not a legal opinion, complete README review, source-code review, depende
 ## Findings
 
 - 30 resources reviewed: 5 first-party and 25 forks.
-- 20 forks are behind their upstream default branch; 5 are commit-identical; 0 are ahead.
+- 18 forks are behind their upstream default branch; 7 are commit-identical; 0 are ahead.
 - Forks are behind by a combined 14,007 upstream commits.
 - Two forks have no root LICENSE file visible in their default-branch root: Premium-blogger-templates and plugins.
 - n8n uses the Sustainable Use License for covered files and a separate Enterprise License for .ee files; the terms restrict production use and commercial redistribution.
