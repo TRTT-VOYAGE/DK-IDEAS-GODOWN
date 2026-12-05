@@ -9,9 +9,9 @@
     "repositories": 30,
     "readme_present": 30,
     "root_license_present": 28,
-    "security_policy_present": 19,
+    "security_policy_present": 18,
     "notice_present": 3,
-    "dependency_manifest_present": 18,
+    "dependency_manifest_present": 17,
     "readme_content_review": "NOT_TESTED",
     "dependency_audit": "NOT_TESTED",
     "security_scan": "NOT_TESTED",
@@ -19,43 +19,328 @@
     "os_ai_transfers": 0
   },
   "evidence_lists": {
-    "readme_present": ["DR-DK-SOVEREIGN-AI-OS","TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-","TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT","TRTT-Voyage-Publishing-Website","DR-DK-SAAS-NEW","Premium-blogger-templates","firecrawl","last30days-skill","agent-browser","n8n","openclaw","superpowers","plugins","diagram-design","stitch-skills","opensre","nginx","security-audit-skill","CLI-Anything","openvino","autoclip","t3code","claude-mem","plannotator","DeepTutor","impeccable","gatherpress","minimind","OpenMausBot","instagram-agent-skill"],
-    "root_license_missing": ["Premium-blogger-templates","plugins"],
-    "security_policy_present": ["DR-DK-SOVEREIGN-AI-OS","TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-","TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT","TRTT-Voyage-Publishing-Website","DR-DK-SAAS-NEW","last30days-skill","n8n","openclaw","diagram-design","stitch-skills","opensre","nginx","CLI-Anything","openvino","autoclip","t3code","gatherpress","OpenMausBot"],
-    "notice_present": ["claude-mem","impeccable","OpenMausBot"],
-    "dependency_manifest_present": ["TRTT-Voyage-Publishing-Website","last30days-skill","agent-browser","n8n","openclaw","superpowers","opensre","openvino","autoclip","t3code","claude-mem","plannotator","DeepTutor","impeccable","gatherpress","minimind","OpenMausBot"]
+    "readme_present": [
+      "DR-DK-SOVEREIGN-AI-OS",
+      "TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT",
+      "TRTT-Voyage-Publishing-Website",
+      "DR-DK-SAAS-NEW",
+      "Premium-blogger-templates",
+      "firecrawl",
+      "last30days-skill",
+      "agent-browser",
+      "n8n",
+      "openclaw",
+      "superpowers",
+      "plugins",
+      "diagram-design",
+      "stitch-skills",
+      "opensre",
+      "nginx",
+      "security-audit-skill",
+      "CLI-Anything",
+      "openvino",
+      "autoclip",
+      "t3code",
+      "claude-mem",
+      "plannotator",
+      "DeepTutor",
+      "impeccable",
+      "gatherpress",
+      "minimind",
+      "OpenMausBot",
+      "instagram-agent-skill"
+    ],
+    "root_license_missing": [
+      "Premium-blogger-templates",
+      "plugins"
+    ],
+    "security_policy_present": [
+      "DR-DK-SOVEREIGN-AI-OS",
+      "TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT",
+      "TRTT-Voyage-Publishing-Website",
+      "DR-DK-SAAS-NEW",
+      "last30days-skill",
+      "n8n",
+      "openclaw",
+      "diagram-design",
+      "stitch-skills",
+      "opensre",
+      "nginx",
+      "CLI-Anything",
+      "openvino",
+      "autoclip",
+      "t3code",
+      "gatherpress",
+      "OpenMausBot"
+    ],
+    "notice_present": [
+      "claude-mem",
+      "impeccable",
+      "OpenMausBot"
+    ],
+    "dependency_manifest_present": [
+      "TRTT-Voyage-Publishing-Website",
+      "last30days-skill",
+      "agent-browser",
+      "n8n",
+      "openclaw",
+      "superpowers",
+      "opensre",
+      "openvino",
+      "autoclip",
+      "t3code",
+      "claude-mem",
+      "plannotator",
+      "DeepTutor",
+      "impeccable",
+      "gatherpress",
+      "minimind",
+      "OpenMausBot"
+    ]
   },
   "per_repository": [
-    {"name":"DR-DK-SOVEREIGN-AI-OS","readme":"PRESENT","license":"PRESENT","security":"PRESENT","notice":"NOT_LISTED","dependency_manifest":"NOT_LISTED"},
-    {"name":"TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-","readme":"PRESENT","license":"PRESENT","security":"PRESENT","notice":"NOT_LISTED","dependency_manifest":"NOT_LISTED"},
-    {"name":"TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT","readme":"PRESENT","license":"PRESENT","security":"PRESENT","notice":"NOT_LISTED","dependency_manifest":"NOT_LISTED"},
-    {"name":"TRTT-Voyage-Publishing-Website","readme":"PRESENT","license":"PRESENT","security":"PRESENT","notice":"NOT_LISTED","dependency_manifest":"package.json; requirements.txt"},
-    {"name":"DR-DK-SAAS-NEW","readme":"PRESENT","license":"PRESENT","security":"PRESENT","notice":"NOT_LISTED","dependency_manifest":"NOT_LISTED"},
-    {"name":"Premium-blogger-templates","readme":"PRESENT","license":"MISSING_AT_ROOT","security":"NOT_LISTED","notice":"NOT_LISTED","dependency_manifest":"NOT_LISTED"},
-    {"name":"firecrawl","readme":"PRESENT","license":"PRESENT","security":"NOT_LISTED","notice":"NOT_LISTED","dependency_manifest":"NOT_LISTED"},
-    {"name":"last30days-skill","readme":"PRESENT","license":"PRESENT","security":"PRESENT","notice":"NOT_LISTED","dependency_manifest":"pyproject.toml"},
-    {"name":"agent-browser","readme":"PRESENT","license":"PRESENT","security":"NOT_LISTED","notice":"NOT_LISTED","dependency_manifest":"package.json; pnpm-lock.yaml"},
-    {"name":"n8n","readme":"PRESENT","license":"PRESENT","security":"PRESENT","notice":"NOT_LISTED","dependency_manifest":"package.json; pnpm-lock.yaml"},
-    {"name":"openclaw","readme":"PRESENT","license":"PRESENT","security":"PRESENT","notice":"NOT_LISTED","dependency_manifest":"package.json; pnpm-lock.yaml"},
-    {"name":"superpowers","readme":"PRESENT","license":"PRESENT","security":"NOT_LISTED","notice":"NOT_LISTED","dependency_manifest":"package.json"},
-    {"name":"plugins","readme":"PRESENT","license":"MISSING_AT_ROOT","security":"NOT_LISTED","notice":"NOT_LISTED","dependency_manifest":"NOT_LISTED"},
-    {"name":"diagram-design","readme":"PRESENT","license":"PRESENT","security":"PRESENT","notice":"NOT_LISTED","dependency_manifest":"NOT_LISTED"},
-    {"name":"stitch-skills","readme":"PRESENT","license":"PRESENT","security":"PRESENT","notice":"NOT_LISTED","dependency_manifest":"NOT_LISTED"},
-    {"name":"opensre","readme":"PRESENT","license":"PRESENT","security":"PRESENT","notice":"NOT_LISTED","dependency_manifest":"pyproject.toml"},
-    {"name":"nginx","readme":"PRESENT","license":"PRESENT","security":"PRESENT","notice":"NOT_LISTED","dependency_manifest":"NOT_LISTED"},
-    {"name":"security-audit-skill","readme":"PRESENT","license":"PRESENT","security":"NOT_LISTED","notice":"NOT_LISTED","dependency_manifest":"NOT_LISTED"},
-    {"name":"CLI-Anything","readme":"PRESENT","license":"PRESENT","security":"PRESENT","notice":"NOT_LISTED","dependency_manifest":"NOT_LISTED"},
-    {"name":"openvino","readme":"PRESENT","license":"PRESENT","security":"PRESENT","notice":"NOT_LISTED","dependency_manifest":"pyproject.toml"},
-    {"name":"autoclip","readme":"PRESENT","license":"PRESENT","security":"PRESENT","notice":"NOT_LISTED","dependency_manifest":"pyproject.toml; requirements.txt"},
-    {"name":"t3code","readme":"PRESENT","license":"PRESENT","security":"PRESENT","notice":"NOT_LISTED","dependency_manifest":"package.json; pnpm-lock.yaml"},
-    {"name":"claude-mem","readme":"PRESENT","license":"PRESENT","security":"NOT_LISTED","notice":"PRESENT","dependency_manifest":"package.json"},
-    {"name":"plannotator","readme":"PRESENT","license":"PRESENT","security":"PRESENT","notice":"NOT_LISTED","dependency_manifest":"package.json"},
-    {"name":"DeepTutor","readme":"PRESENT","license":"PRESENT","security":"NOT_LISTED","notice":"NOT_LISTED","dependency_manifest":"pyproject.toml; requirements.txt"},
-    {"name":"impeccable","readme":"PRESENT","license":"PRESENT","security":"NOT_LISTED","notice":"PRESENT","dependency_manifest":"Cargo.toml; Cargo.lock; package.json"},
-    {"name":"gatherpress","readme":"PRESENT","license":"PRESENT","security":"PRESENT","notice":"NOT_LISTED","dependency_manifest":"composer.json; composer.lock; package.json; package-lock.json"},
-    {"name":"minimind","readme":"PRESENT","license":"PRESENT","security":"NOT_LISTED","notice":"NOT_LISTED","dependency_manifest":"requirements.txt"},
-    {"name":"OpenMausBot","readme":"PRESENT","license":"PRESENT","security":"PRESENT","notice":"PRESENT","dependency_manifest":"package.json; pnpm-lock.yaml"},
-    {"name":"instagram-agent-skill","readme":"PRESENT","license":"PRESENT","security":"NOT_LISTED","notice":"NOT_LISTED","dependency_manifest":"NOT_LISTED"}
+    {
+      "name": "DR-DK-SOVEREIGN-AI-OS",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "PRESENT",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "NOT_LISTED"
+    },
+    {
+      "name": "TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "PRESENT",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "NOT_LISTED"
+    },
+    {
+      "name": "TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "PRESENT",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "NOT_LISTED"
+    },
+    {
+      "name": "TRTT-Voyage-Publishing-Website",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "PRESENT",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "package.json; requirements.txt"
+    },
+    {
+      "name": "DR-DK-SAAS-NEW",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "PRESENT",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "NOT_LISTED"
+    },
+    {
+      "name": "Premium-blogger-templates",
+      "readme": "PRESENT",
+      "license": "MISSING_AT_ROOT",
+      "security": "NOT_LISTED",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "NOT_LISTED"
+    },
+    {
+      "name": "firecrawl",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "NOT_LISTED",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "NOT_LISTED"
+    },
+    {
+      "name": "last30days-skill",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "PRESENT",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "pyproject.toml"
+    },
+    {
+      "name": "agent-browser",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "NOT_LISTED",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "package.json; pnpm-lock.yaml"
+    },
+    {
+      "name": "n8n",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "PRESENT",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "package.json; pnpm-lock.yaml"
+    },
+    {
+      "name": "openclaw",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "PRESENT",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "package.json; pnpm-lock.yaml"
+    },
+    {
+      "name": "superpowers",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "NOT_LISTED",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "package.json"
+    },
+    {
+      "name": "plugins",
+      "readme": "PRESENT",
+      "license": "MISSING_AT_ROOT",
+      "security": "NOT_LISTED",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "NOT_LISTED"
+    },
+    {
+      "name": "diagram-design",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "PRESENT",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "NOT_LISTED"
+    },
+    {
+      "name": "stitch-skills",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "PRESENT",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "NOT_LISTED"
+    },
+    {
+      "name": "opensre",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "PRESENT",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "pyproject.toml"
+    },
+    {
+      "name": "nginx",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "PRESENT",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "NOT_LISTED"
+    },
+    {
+      "name": "security-audit-skill",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "NOT_LISTED",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "NOT_LISTED"
+    },
+    {
+      "name": "CLI-Anything",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "PRESENT",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "NOT_LISTED"
+    },
+    {
+      "name": "openvino",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "PRESENT",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "pyproject.toml"
+    },
+    {
+      "name": "autoclip",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "PRESENT",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "pyproject.toml; requirements.txt"
+    },
+    {
+      "name": "t3code",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "PRESENT",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "package.json; pnpm-lock.yaml"
+    },
+    {
+      "name": "claude-mem",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "NOT_LISTED",
+      "notice": "PRESENT",
+      "dependency_manifest": "package.json"
+    },
+    {
+      "name": "plannotator",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "PRESENT",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "package.json"
+    },
+    {
+      "name": "DeepTutor",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "NOT_LISTED",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "pyproject.toml; requirements.txt"
+    },
+    {
+      "name": "impeccable",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "NOT_LISTED",
+      "notice": "PRESENT",
+      "dependency_manifest": "Cargo.toml; Cargo.lock; package.json"
+    },
+    {
+      "name": "gatherpress",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "PRESENT",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "composer.json; composer.lock; package.json; package-lock.json"
+    },
+    {
+      "name": "minimind",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "NOT_LISTED",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "requirements.txt"
+    },
+    {
+      "name": "OpenMausBot",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "PRESENT",
+      "notice": "PRESENT",
+      "dependency_manifest": "package.json; pnpm-lock.yaml"
+    },
+    {
+      "name": "instagram-agent-skill",
+      "readme": "PRESENT",
+      "license": "PRESENT",
+      "security": "NOT_LISTED",
+      "notice": "NOT_LISTED",
+      "dependency_manifest": "NOT_LISTED"
+    }
   ],
   "limitations": [
     "Root directory listing only; nested files and monorepo package manifests may exist.",
