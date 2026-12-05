@@ -139,7 +139,7 @@
       "license_file": null,
       "license_file_sha": null,
       "license_review": "missing_root_license",
-      "upstream_comparison": "behind",
+      "upstream_comparison": "identical",
       "ahead_by": 0,
       "behind_by": 0,
       "exact_duplicate_module_paths": [],
