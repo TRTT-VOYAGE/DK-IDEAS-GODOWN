@@ -37,7 +37,7 @@ All 30 resources remain **HOLD** for code reuse. No resource is marked APPROVED 
 
 - Machine-readable findings: registry/resource-audit.json
 - Validator: scripts/validate_resource_audit.py
-- Upstream comparisons: GitHub compare API, base=upstream default branch and head=TRTT-VOYAGE fork default branch; per-resource links and counts are recorded in the JSON.
+- Upstream comparisons: GitHub compare API, upstream default branch compared with the TRTT-VOYAGE fork default branch; per-resource ahead/behind counts are recorded in the JSON. Individual comparison URLs and immutable compared commit SHAs were NOT_RECORDED in this initial pass and must be captured before a later approval decision.
 - License file paths and blob SHAs are recorded where found.
 - Duplicate paths were read from the Godown main recursive Git tree.
 
