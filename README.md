@@ -140,3 +140,14 @@ This repository is private. Do not paste its contents into public issues, README
 ## DR-DK SOVEREIGN AI OS 👑💎
 
 This repository is part of the governed TRTT Voyage ecosystem. The central governance, architecture, repository registry and cross-repository operating rules are maintained in [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS). This link does not imply shared deployment, credentials, databases or automatic cross-repository execution.
+
+
+## Security, licensing and intake controls
+
+- This is a private ideas warehouse. Do not copy its contents, private links, research notes, personal records or imported snapshots into public repositories without explicit Owner approval and rights review.
+- Treat every imported repository, archive, file, script and document as untrusted until provenance, license, dependencies and security are inspected.
+- Preserve upstream copyright/license notices and source attribution. A fork or snapshot is not original TRTT work and is not automatically covered by a TRTT license.
+- Promotion into another repository requires an explicit scoped manifest, rights compatibility, security review, feature branch, PR and test evidence.
+- The root LICENSE reserves rights only in original TRTT-owned material; third-party materials remain under their own licenses. Repository access does not grant redistribution rights.
+- See [Security Baseline](docs/SECURITY-BASELINE.md), [License & Provenance](docs/LICENSE-AND-PROVENANCE.md) and [Third-Party Notices](THIRD-PARTY-NOTICES.md).
+- Historical malware/secret scan, collaborator access review and full upstream provenance inventory remain NOT TESTED.
