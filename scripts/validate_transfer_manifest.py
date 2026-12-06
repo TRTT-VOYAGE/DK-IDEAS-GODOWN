@@ -28,8 +28,8 @@ def validate() -> list[str]:
         errors.append("preparation manifest must not claim code transfer")
 
     repos = data.get("repositories")
-    if not isinstance(repos, list) or len(repos) != 30:
-        errors.append("expected exactly 30 candidate records")
+    if not isinstance(repos, list) or len(repos) != 29:
+        errors.append("expected exactly 29 transfer candidate records")
         repos = repos if isinstance(repos, list) else []
 
     ids: set[str] = set()
@@ -81,4 +81,4 @@ if __name__ == "__main__":
         for problem in problems:
             print(f"FAIL: {problem}")
         sys.exit(1)
-    print("PASS: 30 transfer candidates; all approvals, paths and transfer states remain safely gated.")
+    print("PASS: 29 transfer candidates; destination excluded; all approvals, paths and transfer states remain safely gated.")
