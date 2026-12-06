@@ -13,6 +13,7 @@ Add a reusable, machine-validated intake format to the private Godown so resourc
 ## Governance boundary
 - Template defaults remain HOLD, PENDING, NOT_PROMOTED, and NOT_TRANSFERRED.
 - Missing, unknown, and NOASSERTION license states cannot be approved for reuse.
+- Reuse approval itself requires explicit owner approval and all required review gates to PASS.
 - No source repository was modified. No imported source code or assets were copied or executed.
 - No OS-AI transfer, publishing, deployment, secret access, or production setting change occurred.
 
