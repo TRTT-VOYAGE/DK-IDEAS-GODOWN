@@ -10,7 +10,7 @@ This package prepares an auditable transfer queue from the Godown registry into 
 
 ## Current evidence
 
-- Source registry: 30 candidates (5 first-party, 25 forks).
+- Source registry: 29 transfer candidates (4 first-party, 25 forks); the OS-AI destination itself is excluded.
 - Destination repository identity and metadata access: VERIFIED.
 - Candidate-level transfer approvals: 0.
 - Transferred candidates: 0.
