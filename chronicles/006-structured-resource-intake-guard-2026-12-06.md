@@ -19,8 +19,9 @@ Add a reusable, machine-validated intake format to the private Godown so resourc
 ## Verification
 - Feature branch was created from Godown main 2fbab54d1c32673c68c2014b641aac180011d508.
 - First test run exposed two incorrect test assertions; the validator/template checks themselves passed. The assertions were corrected in a follow-up commit.
-- Latest intake workflow run 47622061519 completed SUCCESS on head 5f3a5ff3ce38de1264bcf501e1e18b0feae672f7.
-- Template validation PASS; example record validation PASS; 11/11 unit tests PASS.
-- Existing registry/audit workflow run 47622061495 completed SUCCESS on the same head.
-- PR #38 remains OPEN and unmerged pending Owner review.
-- All seven changed files were read back from the feature branch before the test-only correction; final read-back will be checked against the PR head.
+- Intake workflow run 47622061519 completed SUCCESS; template validation PASS, example validation PASS, and 11/11 unit tests PASS on implementation commit 5f3a5ff3ce38de1264bcf501e1e18b0feae672f7.
+- Registry/audit workflow run 47622061495 completed SUCCESS on the same implementation commit.
+- Exact-PR-head reruns: intake workflow 47622146421 SUCCESS with 11/11 tests; registry/audit workflow 47622146245 SUCCESS, both on commit a64165e525158f697c5a91c6b856743d1d51087b.
+- All seven changed files were fetched back from the PR branch after the test correction and verification addendum — PASS.
+- PR #38 remains OPEN, mergeable, and unmerged pending Owner review.
+- Existing PRs #37 and #33 were left unchanged.
