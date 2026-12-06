@@ -163,6 +163,8 @@ def validate(record: dict, *, template: bool = False) -> list[str]:
     if license_status in {"MISSING", "NOASSERTION", "UNKNOWN"} and reuse == "APPROVED":
         errors.append("reuse cannot be APPROVED while license status is missing, NOASSERTION, or unknown")
     if reuse == "APPROVED":
+        if approval != "APPROVED":
+            errors.append("reuse cannot be APPROVED without explicit owner approval")
         if license_status not in {"VERIFIED", "NOT_APPLICABLE"}:
             errors.append("reuse approval requires VERIFIED or NOT_APPLICABLE license status")
         for gate in REQUIRED_REVIEW_GATES:
