@@ -6,6 +6,7 @@ on:
       - "registry/**"
       - "scripts/validate_registry.py"
       - "scripts/validate_resource_audit.py"
+      - "scripts/validate_phase_2b_inventory.py"
       - ".github/workflows/registry-validation.yml"
       - "REGISTRY-INDEX.md"
       - "chronicles/**"
@@ -29,3 +30,5 @@ jobs:
         run: python scripts/validate_registry.py
       - name: Validate Phase 2 resource audit
         run: python scripts/validate_resource_audit.py
+      - name: Validate Phase 2B root evidence inventory
+        run: python scripts/validate_phase_2b_inventory.py
