@@ -15,14 +15,15 @@
 
 ## T-36 work in this change
 
-- Confirmed the source registry contains 30 candidates: 5 first-party repositories and 25 forks.
+- Confirmed the source registry contains 30 registry records were checked: 5 first-party repositories and 25 forks. The OS-AI destination itself is excluded from transfer candidates.
 - Re-verified the OS-AI destination repository identity, public visibility, default branch and metadata access.
-- Prepared `transfer/os-ai-transfer-manifest.json` with all 30 candidates and candidate-specific review gates.
+- Prepared `transfer/os-ai-transfer-manifest.json` with 29 eligible transfer candidates and candidate-specific review gates.
 - Added a fail-closed validator that rejects accidental approvals, non-empty approved paths, or any claimed transfer.
 - Added the transfer-readiness validator to the existing read-only GitHub Actions workflow.
 
 ## Explicit state and boundaries
 
+- Transfer candidates: 29 (4 first-party, 25 forks). The OS-AI destination is excluded as the destination anchor.
 - Candidate approvals: 0.
 - Approved paths: 0.
 - Code transfers: 0.
