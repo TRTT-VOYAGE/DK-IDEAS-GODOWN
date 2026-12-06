@@ -24,7 +24,7 @@ python -m unittest tests.test_validate_intake_record -v
 - Repository, reference, and archive records need a canonical HTTPS source URL.
 - Record the source commit as a full 40-character Git SHA when one is known.
 - Unknown, missing, or NOASSERTION license status cannot be marked approved for reuse.
-- Reuse approval requires license, security, dependency, privacy, and duplicate-check gates to be PASS.
+- Reuse approval requires explicit owner approval plus license, security, dependency, privacy, and duplicate-check gates to be PASS.
 - Implementation and OS-AI transfer require explicit owner approval.
 - OS-AI transfer additionally requires approved reuse, implemented promotion, and all review gates to pass.
 - Unknown fields fail closed. Do not add tokens, secrets, credentials, or personal data to intake records.
