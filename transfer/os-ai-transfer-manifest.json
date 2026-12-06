@@ -18,8 +18,8 @@
     "code_transfer_status": "NOT_PERFORMED"
   },
   "totals": {
-    "candidates": 30,
-    "first_party": 5,
+    "candidates": 29,
+    "first_party": 4,
     "forks": 25,
     "transfer_approved": 0,
     "transferred": 0
@@ -34,30 +34,6 @@
     "Create a separate scoped implementation PR for approved material only."
   ],
   "repositories": [
-    {
-      "repository_id": "1475803227",
-      "name": "DR-DK-SOVEREIGN-AI-OS",
-      "github_url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS",
-      "source_class": "first_party",
-      "fork": false,
-      "upstream_url": null,
-      "default_branch": "main",
-      "api_spdx_id": "NOASSERTION",
-      "reuse_decision": "NOT_APPROVED",
-      "godown_status": "REGISTERED_CANDIDATE",
-      "os_ai_status": "NOT_TRANSFERRED",
-      "transfer_decision": "NOT_APPROVED",
-      "required_reviews": [
-        "README_AND_SOURCE",
-        "LICENSE_AND_NOTICE",
-        "PROVENANCE_AND_FORK_DIFF",
-        "SECURITY_AND_DEPENDENCIES",
-        "DUPLICATE_AND_ARCHITECTURE",
-        "OWNER_APPROVAL"
-      ],
-      "approved_paths": [],
-      "notes": "Candidate only. No source code or binaries copied."
-    },
     {
       "repository_id": "1471727658",
       "name": "TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
@@ -754,5 +730,10 @@
       "approved_paths": [],
       "notes": "Candidate only. No source code or binaries copied."
     }
-  ]
+  ],
+  "destination_anchor": {
+    "repository_id": "1475803227",
+    "name": "DR-DK-SOVEREIGN-AI-OS",
+    "reason": "This repository is the destination itself; it is indexed for context but is not a transfer candidate."
+  }
 }
