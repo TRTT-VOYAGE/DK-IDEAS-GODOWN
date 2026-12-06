@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "intake_id": "DRDK-INTAKE-001",
+  "item_type": "idea",
+  "title": "Structured resource intake validation",
+  "source": {
+    "url": null,
+    "author_or_maintainer": null,
+    "source_commit": null
+  },
+  "purpose": {
+    "problem": "Unstructured resource notes can omit provenance, review state, or approval boundaries.",
+    "intended_user": "DR-DK Ideas Godown maintainers and future intake automation.",
+    "proposed_value": "Validate structured intake records before they enter the warehouse review queue."
+  },
+  "provenance": {
+    "source_class": "first_party",
+    "license_status": "NOT_APPLICABLE",
+    "license_name": null,
+    "license_url": null,
+    "notice_status": "NOT_APPLICABLE",
+    "attribution_status": "NOT_APPLICABLE",
+    "commercial_use_status": "NOT_APPLICABLE"
+  },
+  "review": {
+    "readme": "NOT_TESTED",
+    "license": "NOT_TESTED",
+    "security": "NOT_TESTED",
+    "dependencies": "NOT_TESTED",
+    "privacy": "NOT_TESTED",
+    "duplicate_check": "NOT_TESTED"
+  },
+  "governance": {
+    "reuse_decision": "HOLD",
+    "owner_approval": "PENDING",
+    "promotion_status": "NOT_PROMOTED",
+    "os_ai_transfer_status": "NOT_TRANSFERRED"
+  },
+  "notes": [
+    "This intake record documents the validator feature itself; it does not approve any third-party resource, code reuse, or OS-AI transfer."
+  ]
+}
