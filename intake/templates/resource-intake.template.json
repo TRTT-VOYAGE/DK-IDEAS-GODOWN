@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "intake_id": "TEMPLATE-REPLACE-ME",
+  "item_type": "repository",
+  "title": "Replace with a concise resource title",
+  "source": {
+    "url": "https://github.com/OWNER/REPOSITORY",
+    "author_or_maintainer": "REPLACE_ME",
+    "source_commit": null
+  },
+  "purpose": {
+    "problem": "Replace with the specific problem this resource may solve",
+    "intended_user": "Replace with the intended user or audience",
+    "proposed_value": "Replace with the potential value; do not claim implementation"
+  },
+  "provenance": {
+    "source_class": "fork",
+    "license_status": "UNKNOWN",
+    "license_name": null,
+    "license_url": null,
+    "notice_status": "UNKNOWN",
+    "attribution_status": "UNKNOWN",
+    "commercial_use_status": "UNKNOWN"
+  },
+  "review": {
+    "readme": "NOT_TESTED",
+    "license": "NOT_TESTED",
+    "security": "NOT_TESTED",
+    "dependencies": "NOT_TESTED",
+    "privacy": "NOT_TESTED",
+    "duplicate_check": "NOT_TESTED"
+  },
+  "governance": {
+    "reuse_decision": "HOLD",
+    "owner_approval": "PENDING",
+    "promotion_status": "NOT_PROMOTED",
+    "os_ai_transfer_status": "NOT_TRANSFERRED"
+  },
+  "notes": [
+    "Template only. Replace all placeholder text and assign a unique intake_id before creating a real record."
+  ]
+}
