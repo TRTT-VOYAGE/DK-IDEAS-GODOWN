@@ -22,7 +22,7 @@ class IntakeRecordValidationTests(unittest.TestCase):
 
     def test_template_is_valid_only_in_template_mode(self):
         self.assertEqual(validate(self.template, template=True), [])
-        self.assertIn("template placeholder", validate(self.template))
+        self.assertTrue(any("template placeholder" in error for error in validate(self.template)))
 
     def test_unknown_top_level_field_fails_closed(self):
         item = copy.deepcopy(self.record)
@@ -34,7 +34,7 @@ class IntakeRecordValidationTests(unittest.TestCase):
         item["item_type"] = "repository"
         item["provenance"]["source_class"] = "fork"
         item["source"]["url"] = "http://github.com/example/repo"
-        self.assertTrue(any("HTTPS URL" in error for error in validate(item)))
+        self.assertTrue(any("must use HTTPS" in error for error in validate(item)))
 
     def test_embedded_credentials_are_rejected(self):
         item = copy.deepcopy(self.record)
