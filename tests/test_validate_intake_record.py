@@ -55,6 +55,15 @@ class IntakeRecordValidationTests(unittest.TestCase):
             item["review"][gate] = "PASS"
         self.assertTrue(any("without explicit owner approval" in error for error in validate(item)))
 
+    def test_reuse_approval_passes_with_owner_approval_and_all_gates(self):
+        item = copy.deepcopy(self.record)
+        item["provenance"]["license_status"] = "VERIFIED"
+        item["governance"]["reuse_decision"] = "APPROVED"
+        item["governance"]["owner_approval"] = "APPROVED"
+        for gate in ("license", "security", "dependencies", "privacy", "duplicate_check"):
+            item["review"][gate] = "PASS"
+        self.assertEqual(validate(item), [])
+
     def test_reuse_approval_requires_all_review_gates(self):
         item = copy.deepcopy(self.record)
         item["provenance"]["license_status"] = "VERIFIED"
