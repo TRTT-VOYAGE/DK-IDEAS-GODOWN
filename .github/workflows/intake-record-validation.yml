@@ -1,0 +1,36 @@
+name: Godown Intake Record Validation
+
+on:
+  pull_request:
+    paths:
+      - "intake/**"
+      - "scripts/validate_intake_record.py"
+      - "tests/test_validate_intake_record.py"
+      - ".github/workflows/intake-record-validation.yml"
+  push:
+    branches: [main]
+    paths:
+      - "intake/**"
+      - "scripts/validate_intake_record.py"
+      - "tests/test_validate_intake_record.py"
+      - ".github/workflows/intake-record-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-intake:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate reusable template
+        run: python scripts/validate_intake_record.py --template intake/templates/resource-intake.template.json
+      - name: Validate example intake record
+        run: python scripts/validate_intake_record.py intake/records/DRDK-INTAKE-001.json
+      - name: Run intake policy tests
+        run: python -m unittest tests.test_validate_intake_record -v
