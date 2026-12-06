@@ -1,10 +1,12 @@
-name: Selected Resource Registry and Audit Validation
+name: Selected Resource Registry and Transfer Readiness Validation
 
 on:
   pull_request:
     paths:
       - "registry/**"
+      - "transfer/**"
       - "scripts/validate_registry.py"
+      - "scripts/validate_transfer_manifest.py"
       - "scripts/validate_resource_audit.py"
       - "scripts/validate_phase_2b_inventory.py"
       - ".github/workflows/registry-validation.yml"
@@ -17,7 +19,7 @@ permissions:
 
 jobs:
   validate:
-    name: Validate registry and Phase 2 audit safety invariants
+    name: Validate registry, audit and transfer safety invariants
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -28,6 +30,8 @@ jobs:
           python-version: "3.12"
       - name: Validate selected repositories and technology references
         run: python scripts/validate_registry.py
+      - name: Validate OS-AI transfer readiness manifest
+        run: python scripts/validate_transfer_manifest.py
       - name: Validate Phase 2 resource audit
         run: python scripts/validate_resource_audit.py
       - name: Validate Phase 2B root evidence inventory
