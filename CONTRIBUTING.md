@@ -9,7 +9,7 @@ This repository is a **private intake, research and preservation workspace**. Co
 - Do not modify another repository, publish an idea, create a product, or trigger deployment from this workspace without separate Owner approval.
 - Do not copy private material into public issues, pull requests, logs, screenshots or external services.
 
-## 2. Required change workflow
+## 2. Required GitOps change workflow
 
 1. Read the current README, relevant source material and existing provenance before editing.
 2. Create a feature branch from the latest `main`.
