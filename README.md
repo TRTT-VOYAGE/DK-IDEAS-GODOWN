@@ -220,3 +220,10 @@ OS-AI governs intake classification and rights/security review before a selected
 ## Copyright — 2027
 
 © 2027 TRTT VOYAGE. All rights reserved for original TRTT Voyage materials in this repository. Third-party materials remain subject to their respective copyrights, licences, and attribution requirements.
+
+
+### bKash payment gateway reference
+
+- Fork reference: [TRTT-VOYAGE/bkash](https://github.com/TRTT-VOYAGE/bkash) (fork of [Shipu/bkash](https://github.com/Shipu/bkash)).
+- Godown intake record: [bkash-MIGRATION-RECORD.md](modules/forked/bkash-MIGRATION-RECORD.md).
+- Status: reference pointer captured; source-code snapshot not yet copied; technical validation not tested; promotion blocked pending licence/provenance, dependency, security and current API review.
