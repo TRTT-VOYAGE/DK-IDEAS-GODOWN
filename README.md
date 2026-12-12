@@ -128,6 +128,16 @@ This README does not claim that GitHub Pages is enabled or that any module is de
 
 Selected source repositories have been preserved under [`modules/`](modules/) as content snapshots. A snapshot is not a GitHub ownership transfer and does not include the source repository commit history unless a module record explicitly says otherwise. Source repositories are not modified by the snapshot process. Treat archived workflows and configuration as reference material only; do not assume they are active. Before adapting or distributing any copied material, review its upstream licence, retain required notices and attribution, and document the changes.
 
+
+### Code snapshots added — 2026-12-12
+
+| Fork | Source commit | Files | Licence | Snapshot |
+|---|---|---:|---|---|
+| [analytics](https://github.com/TRTT-VOYAGE/analytics) (upstream: [jwasham/analytics](https://github.com/jwasham/analytics)) | `784c9433da5965b6b18ce7025cdf8e7e9a4704b1` | 30 | MIT | [`modules/forked/analytics/`](modules/forked/analytics/) |
+| [simple-java-maven-app](https://github.com/TRTT-VOYAGE/simple-java-maven-app) (upstream: [jenkins-docs/simple-java-maven-app](https://github.com/jenkins-docs/simple-java-maven-app)) | `d8c45db560796d68a6f4a0906c0b0fcfd81ab75e` | 10 | MIT | [`modules/forked/simple-java-maven-app/`](modules/forked/simple-java-maven-app/) |
+
+These are complete file-content snapshots of the listed source commit trees; Git commit history is not transplanted. Per-source migration records are stored beside the module folders. The source forks remain unchanged. Tests and security scans were not run as part of this preservation-only batch.
+
 ---
 
 ## Warehouse intake record
