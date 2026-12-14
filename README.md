@@ -128,6 +128,16 @@ This README does not claim that GitHub Pages is enabled or that any module is de
 
 Selected source repositories have been preserved under [`modules/`](modules/) as content snapshots. A snapshot is not a GitHub ownership transfer and does not include the source repository commit history unless a module record explicitly says otherwise. Source repositories are not modified by the snapshot process. Treat archived workflows and configuration as reference material only; do not assume they are active. Before adapting or distributing any copied material, review its upstream licence, retain required notices and attribution, and document the changes.
 
+
+### Code snapshots added — 2026-12-12
+
+| Fork | Source commit | Files | Licence | Snapshot |
+|---|---|---:|---|---|
+| [analytics](https://github.com/TRTT-VOYAGE/analytics) (upstream: [jwasham/analytics](https://github.com/jwasham/analytics)) | `784c9433da5965b6b18ce7025cdf8e7e9a4704b1` | 30 | MIT | [`modules/forked/analytics/`](modules/forked/analytics/) |
+| [simple-java-maven-app](https://github.com/TRTT-VOYAGE/simple-java-maven-app) (upstream: [jenkins-docs/simple-java-maven-app](https://github.com/jenkins-docs/simple-java-maven-app)) | `d8c45db560796d68a6f4a0906c0b0fcfd81ab75e` | 10 | MIT | [`modules/forked/simple-java-maven-app/`](modules/forked/simple-java-maven-app/) |
+
+These are complete file-content snapshots of the listed source commit trees; Git commit history is not transplanted. Per-source migration records are stored beside the module folders. The source forks remain unchanged. Tests and security scans were not run as part of this preservation-only batch.
+
 ---
 
 ## Warehouse intake record
@@ -227,3 +237,48 @@ OS-AI governs intake classification and rights/security review before a selected
 - Fork reference: [TRTT-VOYAGE/bkash](https://github.com/TRTT-VOYAGE/bkash) (fork of [Shipu/bkash](https://github.com/Shipu/bkash)).
 - Godown intake record: [bkash-MIGRATION-RECORD.md](modules/forked/bkash-MIGRATION-RECORD.md).
 - Status: reference pointer captured; source-code snapshot not yet copied; technical validation not tested; promotion blocked pending licence/provenance, dependency, security and current API review.
+
+---
+
+## TRTT Voyage Cosmic GitOps Crown
+
+<p align="center"><a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/TRTT%20Voyage_%20Cosmic%20GitOps%20Crown.png"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/TRTT%20Voyage_%20Cosmic%20GitOps%20Crown.png" alt="TRTT Voyage Cosmic GitOps Crown — master brand reference" width="720" /></a></p>
+
+**TRTT Voyage — Brotherhood • Vision • Innovation • Truth**  
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+### Six Operational Hubs
+
+| Hub | Canonical repository | Responsibility |
+|---|---|---|
+| Governance | [TheRules](https://github.com/TRTT-VOYAGE/TheRules) | Ownership, policy, privacy, security and evidence |
+| AI Factory / GitOps | [DR-DK-SOVEREIGN-AI-OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) | Inventory orchestration, quality gates, tests and PR preparation |
+| CRM Product | [TRTT-CLIENTFLOW](https://github.com/TRTT-VOYAGE/TRTT-CLIENTFLOW) | CRM product runtime, workflows and data contracts |
+| Publishing | [TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | Editorial, SEO and publishing handoff |
+| Blogger Theme | [TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER](https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER) | Blogger XML, design system, responsive layout and assets |
+| Registry / Discovery | [GitHub-SEO-Spider-Web-](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-) | Public repository catalogue, discovery and verified status links |
+
+These links provide portfolio navigation only. They do not, by themselves, prove a runtime integration, data flow, deployment or automated connection. This repository retains its own purpose, source history, licence, technical boundaries and maintenance status.
+
+---
+
+## Six-Hub README Image Gallery
+
+Each image is the official visual asset used by that hub's own README. Select an image to open the corresponding repository README. These are README artwork previews, not full-page screenshots or proof of a technical integration.
+
+<div align="center">
+<table>
+<tr>
+<td align="center"><a href="https://github.com/TRTT-VOYAGE/TheRules/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/main/assets/brand/trtt-voyage-the-rules-banner.svg" alt="TheRules — Governance README" width="180"></a><br><sub>GOVERNANCE · TheRules</sub></td>
+<td align="center"><a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/01-sovereign-ai-os.svg" alt="DR-DK Sovereign AI OS — Factory README" width="180"></a><br><sub>FACTORY · DR-DK SOVEREIGN AI OS</sub></td>
+<td align="center"><a href="https://github.com/TRTT-VOYAGE/TRTT-CLIENTFLOW/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/02-clientflow.svg" alt="TRTT ClientFlow — CRM Product README" width="180"></a><br><sub>CRM PRODUCT · TRTT-CLIENTFLOW</sub></td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/03-publishing.svg" alt="TRTT Voyage Publishing — Publishing README" width="180"></a><br><sub>PUBLISHING · TRTT Voyage Publishing</sub></td>
+<td align="center"><a href="https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/04-blogger-theme.svg" alt="Blogger Theme Design Center — Presentation README" width="180"></a><br><sub>BLOGGER THEME · DESIGN CENTER</sub></td>
+<td align="center"><a href="https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/05-github-seo-spider-web.svg" alt="GitHub SEO Spider Web — Discovery README" width="180"></a><br><sub>DISCOVERY · GITHUB SEO SPIDER WEB</sub></td>
+</tr>
+</table>
+</div>
+
+> **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**

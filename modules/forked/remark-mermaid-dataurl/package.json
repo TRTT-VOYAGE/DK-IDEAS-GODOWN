@@ -58,7 +58,7 @@
     "rehype-stringify": "^10.0.0",
     "remark": "^15.0.0",
     "remark-rehype": "^11.0.0",
-    "typescript": "^5.0.2"
+    "typescript": "^7.0.2"
   },
   "lint-staged": {
     "*.{mjs,cjs,js}": "eslint --cache --fix",
