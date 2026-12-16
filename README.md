@@ -282,3 +282,10 @@ Each image is the official visual asset used by that hub's own README. Select an
 </div>
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## Idea Intake & Provenance Map
+
+![DR-DK Ideas Godown system map](assets/diagrams/ideas-godown.svg)
+
+This conceptual map shows the private intake, provenance review, Owner curation and promotion boundary. It does not authorize publication or copying of third-party material; source licences and attribution must be checked before reuse.
