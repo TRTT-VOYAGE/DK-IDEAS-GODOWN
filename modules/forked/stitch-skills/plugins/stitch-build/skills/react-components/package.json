@@ -9,7 +9,7 @@
     "test": "node --test test/*.test.js"
   },
   "dependencies": {
-    "@swc/core": "^1.16.30"
+    "@swc/core": "^1.16.32"
   },
   "engines": {
     "node": ">=18.0.0"
